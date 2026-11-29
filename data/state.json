@@ -338,7 +338,8 @@
         "zRxwHRk9G_0",
         "dIdnnGfPhP8",
         "cCMcy4MU0po",
-        "6g7mJj1nxSw"
+        "6g7mJj1nxSw",
+        "NpZ7VV18fGo"
       ],
       "worker_initialized": true
     },
@@ -447,13 +448,6 @@
       "summary_attempts": 4,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-02T08:55:10.424122+00:00"
-    },
-    {
-      "video_id": "NpZ7VV18fGo",
-      "title": "安德魯王子淪落街頭？｜為何無遺產、無收入？西敏公爵卻靠信託傳承90億？｜沈旭暉 x Sunny Li 律師｜奇案101・EP05 🇬🇧",
-      "published": "2026-11-15T00:00:29+00:00",
-      "url": "https://www.youtube.com/watch?v=NpZ7VV18fGo",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "mzJLCDwHYr8",
@@ -993,14 +987,28 @@
       "published": "2026-11-29T00:00:33+00:00",
       "url": "https://www.youtube.com/watch?v=KK9VVIW44fM",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "Rh4RJs8twP4",
+      "title": "中期選舉贏，大選就會輸？｜台灣九合一、美國中期選舉魔咒？大數據能夠分析嗎？｜沈旭暉・平行時空・EP68 🇹🇼🇺🇸",
+      "published": "2026-11-29T10:00:18+00:00",
+      "url": "https://www.youtube.com/watch?v=Rh4RJs8twP4",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "tBc-MrkIy3M",
+      "title": "2028年國民黨誰選總統？台灣九合一選舉後形勢檢討｜盧秀燕、蔣萬安、鄭麗文、江啓臣、柯文哲、黃國昌、郭台銘、習近平如何部署？｜沈旭暉 × 傅立言｜校長會客室・國際部・EP64 🇹🇼🇨🇳",
+      "published": "2026-11-29T04:00:17+00:00",
+      "url": "https://www.youtube.com/watch?v=tBc-MrkIy3M",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
     "date": "2026-11-29",
-    "count": 3
+    "count": 4
   },
   "greeted": true,
-  "last_run": "2026-11-29T03:53:03.411525+00:00",
+  "last_run": "2026-11-29T13:39:14.412989+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-11-29T03:50:54.187428+00:00"
+  "last_gemini_attempt_at": "2026-11-29T13:38:03.461025+00:00"
 }
