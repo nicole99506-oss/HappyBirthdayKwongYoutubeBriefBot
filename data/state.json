@@ -343,7 +343,8 @@
         "mzJLCDwHYr8",
         "tkt5antfAWc",
         "LLSZzr7H7Ew",
-        "eo9J5E9kciA"
+        "eo9J5E9kciA",
+        "ZnxKiq3-dlA"
       ],
       "worker_initialized": true
     },
@@ -452,13 +453,6 @@
       "summary_attempts": 4,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-02T08:55:10.424122+00:00"
-    },
-    {
-      "video_id": "ZnxKiq3-dlA",
-      "title": "黃仁勳的哈薩克秘密：中國AI的後門？｜美國4.5萬枚晶片、新疆11萬枚GPU 神秘去向｜沈旭暉・國際未來學・EP07 🇰🇿🇺🇸🇨🇳",
-      "published": "2026-11-17T00:00:09+00:00",
-      "url": "https://www.youtube.com/watch?v=ZnxKiq3-dlA",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "axy7xPIN6bY",
@@ -1026,14 +1020,70 @@
       "published": "2026-12-01T00:00:04+00:00",
       "url": "https://www.youtube.com/watch?v=Thczl3dJQUM",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "WMGv-NgpsCk",
+      "title": "72萬俄軍死亡，普京為何還打得下去？｜「戰鬥民族」不是「戰勝民族」，為何俄軍傷亡從來驚人｜SimonLab｜烽火大地101 🇷🇺🇺🇦",
+      "published": "2026-12-02T04:00:32+00:00",
+      "url": "https://www.youtube.com/watch?v=WMGv-NgpsCk",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "2Y8blIRfMKw",
+      "title": "阿爾巴尼亞火烈鳥革命｜特朗普家族投資 如何引爆反貪浪潮？｜沈旭暉・平行時空・EP71 🇦🇱🇺🇸",
+      "published": "2026-12-02T03:51:58+00:00",
+      "url": "https://www.youtube.com/watch?v=2Y8blIRfMKw",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "XcF8lic9-co",
+      "title": "鑽石做晶片？中國人爆買山寨鑽石 反令鑽石王國博茨瓦納左右AI大局？｜戴比爾斯易主 鑽石散熱晶片新棋局｜沈旭暉・國際未來學・EP21 🇧🇼🇨🇳🇺🇸🇬🇧🇿🇦💎",
+      "published": "2026-12-02T00:00:38+00:00",
+      "url": "https://www.youtube.com/watch?v=XcF8lic9-co",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "ZunYsvGgX-Q",
+      "title": "Elon Musk 送 SpaceX 股票，背後有陰謀？｜官商合作｜Simon Lab｜國際關係101｜🇺🇸🚀",
+      "published": "2026-12-01T15:00:39+00:00",
+      "url": "https://www.youtube.com/watch?v=ZunYsvGgX-Q",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "8ExXbTLk8dg",
+      "title": "真假大出賣：金正恩與普京真割席？還是烏克蘭認知作戰？｜沈旭暉・平行時空・EP70 🇰🇵🇷🇺🇺🇦🇰🇷",
+      "published": "2026-12-01T10:00:06+00:00",
+      "url": "https://www.youtube.com/watch?v=8ExXbTLk8dg",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "0FrNFtavM5A",
+      "title": "Why Putin Can't Rebuild the Soviet Empire",
+      "published": "2026-12-02T01:00:04+00:00",
+      "url": "https://www.youtube.com/watch?v=0FrNFtavM5A",
+      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
+    },
+    {
+      "video_id": "_rxrlwMkG_g",
+      "title": "Russia Wins an Ugly Victory",
+      "published": "2026-12-01T18:00:29+00:00",
+      "url": "https://www.youtube.com/watch?v=_rxrlwMkG_g",
+      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
+    },
+    {
+      "video_id": "oD09sNoC7pA",
+      "title": "Nukes, Nationalism, and the Ukraine War | Episode 18",
+      "published": "2026-12-01T14:00:26+00:00",
+      "url": "https://www.youtube.com/watch?v=oD09sNoC7pA",
+      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
     }
   ],
   "daily": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "count": 1
   },
   "greeted": true,
-  "last_run": "2026-12-01T07:06:52.683715+00:00",
+  "last_run": "2026-12-02T04:47:35.443063+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-01T07:06:40.260201+00:00"
+  "last_gemini_attempt_at": "2026-12-02T04:47:12.205406+00:00"
 }
