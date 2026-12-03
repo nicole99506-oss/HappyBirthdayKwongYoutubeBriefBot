@@ -450,9 +450,9 @@
       "published": "2026-11-13T17:31:54+00:00",
       "url": "https://www.youtube.com/watch?v=MzRkgbnZzfA",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ",
-      "summary_attempts": 4,
+      "summary_attempts": 5,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
-      "next_retry_at": "2026-12-02T08:55:10.424122+00:00"
+      "next_retry_at": "2026-12-10T05:22:43.977760+00:00"
     },
     {
       "video_id": "axy7xPIN6bY",
@@ -1076,6 +1076,27 @@
       "published": "2026-12-01T14:00:26+00:00",
       "url": "https://www.youtube.com/watch?v=oD09sNoC7pA",
       "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
+    },
+    {
+      "video_id": "Eqk96aEykpc",
+      "title": "伊朗用星鏈支援對美軍行動？｜ 伊朗收繳的星鏈是「合法戰利品」？｜烽火大地101｜🇺🇸🇮🇷",
+      "published": "2026-12-03T04:00:22+00:00",
+      "url": "https://www.youtube.com/watch?v=Eqk96aEykpc",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "aYwcQti2rXs",
+      "title": "俄羅斯石油是最大贏家？美國封鎖伊朗放生普京？｜特朗普放行俄油，是否拿起石頭砸自己腳？｜沈旭暉・國際未來學・EP22 🇺🇸🇮🇷🇷🇺🇺🇦",
+      "published": "2026-12-03T00:00:11+00:00",
+      "url": "https://www.youtube.com/watch?v=aYwcQti2rXs",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "2RIcWW68Lt8",
+      "title": "巴菲特看透中國？股神徒底是六四學運領袖？｜價值投資與統戰｜Simon Lab｜國際關係101｜🇺🇸🇨🇳",
+      "published": "2026-12-02T15:00:12+00:00",
+      "url": "https://www.youtube.com/watch?v=2RIcWW68Lt8",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
@@ -1083,7 +1104,7 @@
     "count": 1
   },
   "greeted": true,
-  "last_run": "2026-12-02T04:47:35.443063+00:00",
+  "last_run": "2026-12-03T05:22:43.979684+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-02T04:47:12.205406+00:00"
+  "last_gemini_attempt_at": "2026-12-03T05:22:43.247678+00:00"
 }
