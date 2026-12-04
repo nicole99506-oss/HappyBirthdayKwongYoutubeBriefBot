@@ -344,7 +344,8 @@
         "tkt5antfAWc",
         "LLSZzr7H7Ew",
         "eo9J5E9kciA",
-        "ZnxKiq3-dlA"
+        "ZnxKiq3-dlA",
+        "axy7xPIN6bY"
       ],
       "worker_initialized": true
     },
@@ -453,13 +454,6 @@
       "summary_attempts": 5,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-10T05:22:43.977760+00:00"
-    },
-    {
-      "video_id": "axy7xPIN6bY",
-      "title": "黃仁勳下台，十萬人聯署要佢返嚟？  #國際關係",
-      "published": "2026-11-16T19:00:36+00:00",
-      "url": "https://www.youtube.com/watch?v=axy7xPIN6bY",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "9uh5BXdGvYQ",
@@ -1097,14 +1091,56 @@
       "published": "2026-12-02T15:00:12+00:00",
       "url": "https://www.youtube.com/watch?v=2RIcWW68Lt8",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "Ryes_s04Ma4",
+      "title": "伊朗導彈打得完嗎？白宮說已摧毀　美國情報卻估計仍有逾千枚｜烽火大地101｜🇺🇸🇮🇱🇮🇷",
+      "published": "2026-12-04T04:00:13+00:00",
+      "url": "https://www.youtube.com/watch?v=Ryes_s04Ma4",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "yi3LGo8Af2A",
+      "title": "如果美國吞併全北美：改變世界的10件事｜沈旭暉・國際未來學・EP23 🇺🇸🇨🇦🇲🇽🇬🇱🇨🇺🇵🇦",
+      "published": "2026-12-04T00:00:36+00:00",
+      "url": "https://www.youtube.com/watch?v=yi3LGo8Af2A",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "GITZRFf4-48",
+      "title": "西班牙右翼上台，從此不再親中？中國一年失去兩個歐洲好朋友？｜對華去風險｜Simon Lab｜國際關係101｜🇪🇸🇨🇳🇭🇺🇪🇺",
+      "published": "2026-12-03T15:00:28+00:00",
+      "url": "https://www.youtube.com/watch?v=GITZRFf4-48",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "ztYJjw4QYGk",
+      "title": "中國人看得起北韓嗎？習近平21響禮炮迎金正恩 網民為何笑「金三胖」？｜忘恩負義、夜郎自大，北韓在中國網絡的流行形象｜沈旭暉・平行時空・EP72 🇨🇳🇰🇵",
+      "published": "2026-12-03T10:00:08+00:00",
+      "url": "https://www.youtube.com/watch?v=ztYJjw4QYGk",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "zCHJZ-vTkqM",
+      "title": "Stalin Was Right About the Pope",
+      "published": "2026-12-03T15:00:00+00:00",
+      "url": "https://www.youtube.com/watch?v=zCHJZ-vTkqM",
+      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
+    },
+    {
+      "video_id": "9_JE0QuI_8M",
+      "title": "The Pope Has No Army | Ask The Professor",
+      "published": "2026-12-03T14:00:30+00:00",
+      "url": "https://www.youtube.com/watch?v=9_JE0QuI_8M",
+      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
     }
   ],
   "daily": {
-    "date": "2026-12-02",
+    "date": "2026-12-04",
     "count": 1
   },
   "greeted": true,
-  "last_run": "2026-12-03T05:22:43.979684+00:00",
+  "last_run": "2026-12-04T06:14:00.010456+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-03T05:22:43.247678+00:00"
+  "last_gemini_attempt_at": "2026-12-04T06:13:52.378620+00:00"
 }
