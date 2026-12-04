@@ -460,7 +460,10 @@
       "title": "Nvidia 不能失去黃仁勳？他能否強勢回歸？｜創辦人困境｜Simon Lab｜國際關係101｜🇺🇸🇹🇼",
       "published": "2026-11-16T15:00:14+00:00",
       "url": "https://www.youtube.com/watch?v=9uh5BXdGvYQ",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ",
+      "summary_attempts": 1,
+      "last_summary_error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "next_retry_at": "2026-12-04T16:10:37.326683+00:00"
     },
     {
       "video_id": "LZqDr9JiZIE",
@@ -1133,6 +1136,20 @@
       "published": "2026-12-03T14:00:30+00:00",
       "url": "https://www.youtube.com/watch?v=9_JE0QuI_8M",
       "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
+    },
+    {
+      "video_id": "JQdeQjizp0o",
+      "title": "英法吞併俄羅斯領土？｜俄羅斯傳召英法大使、警告用核武｜飛地加里寧格勒是前哨，還是死穴？｜沈旭暉・平行時空・EP73 🇷🇺🇱🇹🇵🇱🇬🇧🇫🇷🇺🇦🇫🇮🇸🇪🇪🇪🇱🇻",
+      "published": "2026-12-04T10:00:10+00:00",
+      "url": "https://www.youtube.com/watch?v=JQdeQjizp0o",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "tV5JiGtJkT0",
+      "title": "If I Were Iran, I'd Escalate | A Conversation with Krystal Ball",
+      "published": "2026-12-04T14:01:10+00:00",
+      "url": "https://www.youtube.com/watch?v=tV5JiGtJkT0",
+      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
     }
   ],
   "daily": {
@@ -1140,7 +1157,7 @@
     "count": 1
   },
   "greeted": true,
-  "last_run": "2026-12-04T06:14:00.010456+00:00",
+  "last_run": "2026-12-04T15:10:37.330398+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-04T06:13:52.378620+00:00"
+  "last_gemini_attempt_at": "2026-12-04T15:09:33.772996+00:00"
 }
