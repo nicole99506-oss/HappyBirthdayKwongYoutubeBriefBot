@@ -345,7 +345,8 @@
         "LLSZzr7H7Ew",
         "eo9J5E9kciA",
         "ZnxKiq3-dlA",
-        "axy7xPIN6bY"
+        "axy7xPIN6bY",
+        "9uh5BXdGvYQ"
       ],
       "worker_initialized": true
     },
@@ -454,16 +455,6 @@
       "summary_attempts": 5,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-10T05:22:43.977760+00:00"
-    },
-    {
-      "video_id": "9uh5BXdGvYQ",
-      "title": "Nvidia 不能失去黃仁勳？他能否強勢回歸？｜創辦人困境｜Simon Lab｜國際關係101｜🇺🇸🇹🇼",
-      "published": "2026-11-16T15:00:14+00:00",
-      "url": "https://www.youtube.com/watch?v=9uh5BXdGvYQ",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ",
-      "summary_attempts": 1,
-      "last_summary_error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-      "next_retry_at": "2026-12-04T16:10:37.326683+00:00"
     },
     {
       "video_id": "LZqDr9JiZIE",
@@ -1150,14 +1141,21 @@
       "published": "2026-12-04T14:01:10+00:00",
       "url": "https://www.youtube.com/watch?v=tV5JiGtJkT0",
       "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
+    },
+    {
+      "video_id": "qY6EvkXQXDY",
+      "title": "黃仁勳國會聽證會，承認走私？婚外情？白宮挽留？晶片流入中國誰負責？｜出口管制｜Simon Lab｜國際關係101｜🇺🇸🇨🇳",
+      "published": "2026-12-04T15:00:25+00:00",
+      "url": "https://www.youtube.com/watch?v=qY6EvkXQXDY",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "count": 1
   },
   "greeted": true,
-  "last_run": "2026-12-04T15:10:37.330398+00:00",
+  "last_run": "2026-12-04T22:40:01.969281+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-04T15:09:33.772996+00:00"
+  "last_gemini_attempt_at": "2026-12-04T22:39:30.032328+00:00"
 }
