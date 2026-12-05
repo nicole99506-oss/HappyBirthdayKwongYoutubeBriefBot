@@ -439,7 +439,8 @@
         "eWwxh1PV7-w",
         "NFRqu492kIw",
         "aHkFh6Wi8To",
-        "O7DU5_2u5Gk"
+        "O7DU5_2u5Gk",
+        "LZqDr9JiZIE"
       ],
       "worker_initialized": true
     }
@@ -455,13 +456,6 @@
       "summary_attempts": 5,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-10T05:22:43.977760+00:00"
-    },
-    {
-      "video_id": "LZqDr9JiZIE",
-      "title": "Nationalism Is Pulling Europe Apart",
-      "published": "2026-11-16T23:00:10+00:00",
-      "url": "https://www.youtube.com/watch?v=LZqDr9JiZIE",
-      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
     },
     {
       "video_id": "-a5FXMbF22s",
@@ -1148,14 +1142,28 @@
       "published": "2026-12-04T15:00:25+00:00",
       "url": "https://www.youtube.com/watch?v=qY6EvkXQXDY",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "9MF3hK6ovF8",
+      "title": "同是二戰戰勝國，蘇聯軍隊死亡為何是美軍21倍？｜「戰鬥民族」不是「戰勝民族」｜烽火大地101｜🇷🇺🇺🇸",
+      "published": "2026-12-05T04:00:36+00:00",
+      "url": "https://www.youtube.com/watch?v=9MF3hK6ovF8",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "BlGP_Ju8GO4",
+      "title": "信「黃仁勳教」法律上有好處嗎？｜撐波、戴筲箕、山達基：法庭怎樣定義宗教？｜沈旭暉 x Sunny Li 律師｜奇案101・EP07 🇺🇸🇬🇧🇹🇼",
+      "published": "2026-12-04T23:59:08+00:00",
+      "url": "https://www.youtube.com/watch?v=BlGP_Ju8GO4",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
     "date": "2026-12-05",
-    "count": 1
+    "count": 2
   },
   "greeted": true,
-  "last_run": "2026-12-04T22:40:01.969281+00:00",
+  "last_run": "2026-12-05T04:33:32.995072+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-04T22:39:30.032328+00:00"
+  "last_gemini_attempt_at": "2026-12-05T04:33:25.892468+00:00"
 }
