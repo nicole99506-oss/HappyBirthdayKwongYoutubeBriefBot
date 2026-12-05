@@ -440,7 +440,8 @@
         "NFRqu492kIw",
         "aHkFh6Wi8To",
         "O7DU5_2u5Gk",
-        "LZqDr9JiZIE"
+        "LZqDr9JiZIE",
+        "-a5FXMbF22s"
       ],
       "worker_initialized": true
     }
@@ -456,13 +457,6 @@
       "summary_attempts": 5,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-10T05:22:43.977760+00:00"
-    },
-    {
-      "video_id": "-a5FXMbF22s",
-      "title": "America Won’t Tolerate European Rivals",
-      "published": "2026-11-16T15:00:29+00:00",
-      "url": "https://www.youtube.com/watch?v=-a5FXMbF22s",
-      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
     },
     {
       "video_id": "9J1l7aX-hqU",
@@ -1156,14 +1150,28 @@
       "published": "2026-12-04T23:59:08+00:00",
       "url": "https://www.youtube.com/watch?v=BlGP_Ju8GO4",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "OovL3xqHktU",
+      "title": "所羅門群島外交大逆轉：澳洲近十倍出手 中國真的敗走離場？｜沈旭暉・平行時空・EP74 🇸🇧🇦🇺🇨🇳🇺🇸🇵🇬",
+      "published": "2026-12-05T10:00:29+00:00",
+      "url": "https://www.youtube.com/watch?v=OovL3xqHktU",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "s3MRWp6ICqw",
+      "title": "What the Hell Happened to Europe? | A Dialogue with Elina Xenophontos",
+      "published": "2026-12-05T11:05:33+00:00",
+      "url": "https://www.youtube.com/watch?v=s3MRWp6ICqw",
+      "channel_id": "UCVlAELI2OVTx03PvpXoLCWQ"
     }
   ],
   "daily": {
     "date": "2026-12-05",
-    "count": 2
+    "count": 3
   },
   "greeted": true,
-  "last_run": "2026-12-05T04:33:32.995072+00:00",
+  "last_run": "2026-12-05T14:34:51.814693+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-05T04:33:25.892468+00:00"
+  "last_gemini_attempt_at": "2026-12-05T14:34:45.561975+00:00"
 }
