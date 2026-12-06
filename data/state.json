@@ -347,7 +347,8 @@
         "ZnxKiq3-dlA",
         "axy7xPIN6bY",
         "9uh5BXdGvYQ",
-        "lB0CdQlI_KI"
+        "lB0CdQlI_KI",
+        "oIw32O3LhjM"
       ],
       "worker_initialized": true
     },
@@ -459,13 +460,6 @@
       "summary_attempts": 5,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-10T05:22:43.977760+00:00"
-    },
-    {
-      "video_id": "oIw32O3LhjM",
-      "title": "特朗普、習近平、普京深圳會面：中國或成最大贏家？｜APEC深圳峰會｜Simon Lab｜國際關係101｜🇨🇳🇺🇸🇷🇺",
-      "published": "2026-11-17T15:00:15+00:00",
-      "url": "https://www.youtube.com/watch?v=oIw32O3LhjM",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "ID81PtJioos",
@@ -1173,14 +1167,42 @@
       "published": "2026-12-06T00:00:08+00:00",
       "url": "https://www.youtube.com/watch?v=94bMfeKFI9k",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "8H1gPepLp4c",
+      "title": "越南的震怒：寮國淪為中國保護國？｜越南也有一帶一路？寮國如何突破內陸國家困局？亞洲最後三個共產國家明爭暗鬥｜沈旭暉・平行時空・EP75 🇻🇳🇱🇦🇨🇳🇹🇭",
+      "published": "2026-12-06T10:00:01+00:00",
+      "url": "https://www.youtube.com/watch?v=8H1gPepLp4c",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "WTUk7GmugM0",
+      "title": "全新的車，為何當成二手車出口？中國車市的 零公里二手車",
+      "published": "2026-12-06T09:30:27+00:00",
+      "url": "https://www.youtube.com/watch?v=WTUk7GmugM0",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "BPig7fAXHCg",
+      "title": "黃仁勳重掌 Nvidia，全靠特朗普？民主黨要查白宮  #國際關係",
+      "published": "2026-12-06T06:00:14+00:00",
+      "url": "https://www.youtube.com/watch?v=BPig7fAXHCg",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "6YvEJ822PL0",
+      "title": "海上霸權迦太基 如果征服羅馬帝國？｜湛國揚 × 沈旭暉｜校長會客室・歷史部・EP67 🇹🇳🇮🇹🐘",
+      "published": "2026-12-06T04:00:38+00:00",
+      "url": "https://www.youtube.com/watch?v=6YvEJ822PL0",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
     "date": "2026-12-06",
-    "count": 2
+    "count": 3
   },
   "greeted": true,
-  "last_run": "2026-12-06T04:07:36.494638+00:00",
+  "last_run": "2026-12-06T13:47:18.436032+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-06T04:07:03.885487+00:00"
+  "last_gemini_attempt_at": "2026-12-06T13:47:00.120583+00:00"
 }
