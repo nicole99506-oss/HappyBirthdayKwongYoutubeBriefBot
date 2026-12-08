@@ -448,7 +448,8 @@
         "O7DU5_2u5Gk",
         "LZqDr9JiZIE",
         "-a5FXMbF22s",
-        "9J1l7aX-hqU"
+        "9J1l7aX-hqU",
+        "xR-kl0d1dNM"
       ],
       "worker_initialized": true
     }
@@ -464,13 +465,6 @@
       "summary_attempts": 5,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-10T05:22:43.977760+00:00"
-    },
-    {
-      "video_id": "xR-kl0d1dNM",
-      "title": "Europe is Coming Apart | Episode 16",
-      "published": "2026-11-18T14:00:27+00:00",
-      "url": "https://www.youtube.com/watch?v=xR-kl0d1dNM",
-      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
     },
     {
       "video_id": "lwVjpm93vJ0",
@@ -1234,14 +1228,49 @@
       "published": "2026-12-08T00:00:11+00:00",
       "url": "https://www.youtube.com/watch?v=F-2XSvjTbWM",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "NerhOLgBSKU",
+      "title": "紐約華人廚師地鐵遇襲不治，為何甚少人為亞裔發聲？亞裔的命也是命？｜種族政治｜Simon Lab｜國際關係101｜🇺🇸",
+      "published": "2026-12-08T15:00:09+00:00",
+      "url": "https://www.youtube.com/watch?v=NerhOLgBSKU",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "9OnobX2j-sA",
+      "title": "特朗普叛將洩密入獄｜黃仁勳能否倖免？｜沈旭暉・國際未來學・EP27 🇺🇸",
+      "published": "2026-12-08T13:36:16+00:00",
+      "url": "https://www.youtube.com/watch?v=9OnobX2j-sA",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "9YLUqav0p7c",
+      "title": "愛沙尼亞新鐵幕？全面封關對俄，究竟是誰拉起新鐵幕？｜沈旭暉・平行時空・EP77 🇪🇪🇷🇺",
+      "published": "2026-12-08T10:00:10+00:00",
+      "url": "https://www.youtube.com/watch?v=9YLUqav0p7c",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "xmLu9yYv1Vc",
+      "title": "America Talks Liberal. It Acts Realist.",
+      "published": "2026-12-08T15:00:20+00:00",
+      "url": "https://www.youtube.com/watch?v=xmLu9yYv1Vc",
+      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
+    },
+    {
+      "video_id": "9oVK8MipQ68",
+      "title": "Liberal Hegemony Is Dead | Ask the Professor",
+      "published": "2026-12-08T14:00:22+00:00",
+      "url": "https://www.youtube.com/watch?v=9oVK8MipQ68",
+      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
     }
   ],
   "daily": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "count": 1
   },
   "greeted": true,
-  "last_run": "2026-12-08T05:14:52.481329+00:00",
+  "last_run": "2026-12-08T16:58:10.532494+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-08T05:14:47.845440+00:00"
+  "last_gemini_attempt_at": "2026-12-08T16:57:51.196921+00:00"
 }
