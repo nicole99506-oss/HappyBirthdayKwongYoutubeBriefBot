@@ -351,7 +351,8 @@
         "oIw32O3LhjM",
         "ID81PtJioos",
         "_7xBtoiKuJc",
-        "WUbu9qzs6yo"
+        "WUbu9qzs6yo",
+        "pTAy0dH6JTI"
       ],
       "worker_initialized": true
     },
@@ -463,13 +464,6 @@
       "summary_attempts": 5,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-10T05:22:43.977760+00:00"
-    },
-    {
-      "video_id": "pTAy0dH6JTI",
-      "title": "特朗普、習近平、普京深圳同枱，中國主場會贏嗎？  #國際關係",
-      "published": "2026-11-18T08:53:23+00:00",
-      "url": "https://www.youtube.com/watch?v=pTAy0dH6JTI",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "xR-kl0d1dNM",
@@ -1226,14 +1220,28 @@
       "published": "2026-12-07T04:00:00+00:00",
       "url": "https://www.youtube.com/watch?v=Se9zqlRBucs",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "CUsGdiokcYA",
+      "title": "沒有中國留學生 澳洲經濟會崩潰？｜沈旭暉 x 張大寶｜校長會客室・國際部・EP69 🇦🇺🇨🇳",
+      "published": "2026-12-08T04:00:29+00:00",
+      "url": "https://www.youtube.com/watch?v=CUsGdiokcYA",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "F-2XSvjTbWM",
+      "title": "英國工黨DQ動物農莊？奧維爾不夠政治正確？｜GCSE書單改革，是教育問題還是政治博弈？｜沈旭暉・國際未來學・EP26 🇬🇧",
+      "published": "2026-12-08T00:00:11+00:00",
+      "url": "https://www.youtube.com/watch?v=F-2XSvjTbWM",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
-    "date": "2026-12-07",
-    "count": 3
+    "date": "2026-12-08",
+    "count": 1
   },
   "greeted": true,
-  "last_run": "2026-12-07T15:53:05.057104+00:00",
+  "last_run": "2026-12-08T05:14:52.481329+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-07T15:52:36.719210+00:00"
+  "last_gemini_attempt_at": "2026-12-08T05:14:47.845440+00:00"
 }
