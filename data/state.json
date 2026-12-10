@@ -463,9 +463,9 @@
       "published": "2026-11-13T17:31:54+00:00",
       "url": "https://www.youtube.com/watch?v=MzRkgbnZzfA",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ",
-      "summary_attempts": 5,
+      "summary_attempts": 6,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
-      "next_retry_at": "2026-12-10T05:22:43.977760+00:00"
+      "next_retry_at": "2026-12-17T07:01:15.417665+00:00"
     },
     {
       "video_id": "FUbYAm_swzk",
@@ -1264,6 +1264,34 @@
       "published": "2026-12-08T17:02:43+00:00",
       "url": "https://www.youtube.com/watch?v=Ax5Xrr6I7EA",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "loxwUcARN9I",
+      "title": "電動車大戰：中國反勝美國？｜陳永新博士 × 沈旭暉博士｜校長會客室・國際部・EP71 🇨🇳🇺🇸🇪🇺🇯🇵 🚗",
+      "published": "2026-12-10T04:00:02+00:00",
+      "url": "https://www.youtube.com/watch?v=loxwUcARN9I",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "6kVo_vD4Tlo",
+      "title": "北韓韭菜：金正恩下令用眾籌App 全國課金造戰艦？｜北韓內聯網的秘密・北韓人無需交稅？金正日先軍政治被推翻？｜沈旭暉・國際未來學・EP28 🇰🇵",
+      "published": "2026-12-10T00:00:23+00:00",
+      "url": "https://www.youtube.com/watch?v=6kVo_vD4Tlo",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "PravqCsJb_U",
+      "title": "倫敦中國大使館使用電擊棒，英國無法介入？｜外交豁免｜Simon Lab｜國際關係101｜🇬🇧🇨🇳",
+      "published": "2026-12-09T15:00:38+00:00",
+      "url": "https://www.youtube.com/watch?v=PravqCsJb_U",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "pVXCYHPpsjs",
+      "title": "中國人口危機，比日本更可怕？｜羅家聰博士 × 沈旭暉博士｜校長會客室・國際部・EP70 🇨🇳🇯🇵",
+      "published": "2026-12-09T04:00:24+00:00",
+      "url": "https://www.youtube.com/watch?v=pVXCYHPpsjs",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
@@ -1271,7 +1299,7 @@
     "count": 2
   },
   "greeted": true,
-  "last_run": "2026-12-09T02:50:25.235049+00:00",
+  "last_run": "2026-12-10T07:01:15.420180+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-09T02:49:24.401787+00:00"
+  "last_gemini_attempt_at": "2026-12-10T07:01:14.958008+00:00"
 }
