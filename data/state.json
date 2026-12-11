@@ -450,7 +450,8 @@
         "LZqDr9JiZIE",
         "-a5FXMbF22s",
         "9J1l7aX-hqU",
-        "xR-kl0d1dNM"
+        "xR-kl0d1dNM",
+        "FUbYAm_swzk"
       ],
       "worker_initialized": true
     }
@@ -466,13 +467,6 @@
       "summary_attempts": 6,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-17T07:01:15.417665+00:00"
-    },
-    {
-      "video_id": "FUbYAm_swzk",
-      "title": "Why NATO Needs Weak Allies",
-      "published": "2026-11-18T15:00:30+00:00",
-      "url": "https://www.youtube.com/watch?v=FUbYAm_swzk",
-      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
     },
     {
       "video_id": "4JgWM49I6Fg",
@@ -1292,14 +1286,49 @@
       "published": "2026-12-09T04:00:24+00:00",
       "url": "https://www.youtube.com/watch?v=pVXCYHPpsjs",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "DrxNDjWXdUs",
+      "title": "New 中國AI 短劇如何佔領世界？末日重生回到17歲！憑藉前世記憶迅速致富？（全集）｜馮敬恩・大學堂｜軟實力｜文化出海｜注意力經濟｜記憶體｜國族主義｜文化輸出｜柳如煙｜紅果｜🇨🇳",
+      "published": "2026-12-11T00:00:03+00:00",
+      "url": "https://www.youtube.com/watch?v=DrxNDjWXdUs",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "DcdEHBt-Dpk",
+      "title": "萬億計劃 SpaceX Tesla 合併告吹，Elon Musk 輸了？｜科技霸權｜Simon Lab｜國際關係101｜🇺🇸🇨🇳🇺🇦🇹🇼",
+      "published": "2026-12-10T15:00:01+00:00",
+      "url": "https://www.youtube.com/watch?v=DcdEHBt-Dpk",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "AhIOYZMCbm0",
+      "title": "特朗普又輸：諾貝爾和平獎如何選出？五個挪威人，決定世界和平｜沈旭暉・平行時空・EP79 🇳🇴🇺🇳🇺🇸🏅",
+      "published": "2026-12-10T10:00:12+00:00",
+      "url": "https://www.youtube.com/watch?v=AhIOYZMCbm0",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "ItIw2fau3U0",
+      "title": "If Aliens Land, Don't Cooperate",
+      "published": "2026-12-10T16:29:17+00:00",
+      "url": "https://www.youtube.com/watch?v=ItIw2fau3U0",
+      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
+    },
+    {
+      "video_id": "ptO0XqZfR2Y",
+      "title": "Would Earth Unite Against Aliens? | Ask the Professor",
+      "published": "2026-12-10T14:00:12+00:00",
+      "url": "https://www.youtube.com/watch?v=ptO0XqZfR2Y",
+      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
     }
   ],
   "daily": {
-    "date": "2026-12-09",
-    "count": 2
+    "date": "2026-12-11",
+    "count": 1
   },
   "greeted": true,
-  "last_run": "2026-12-10T07:01:15.420180+00:00",
+  "last_run": "2026-12-11T00:27:04.441598+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-10T07:01:14.958008+00:00"
+  "last_gemini_attempt_at": "2026-12-11T00:26:58.497666+00:00"
 }
