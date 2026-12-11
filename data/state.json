@@ -353,7 +353,8 @@
         "_7xBtoiKuJc",
         "WUbu9qzs6yo",
         "pTAy0dH6JTI",
-        "lwVjpm93vJ0"
+        "lwVjpm93vJ0",
+        "4JgWM49I6Fg"
       ],
       "worker_initialized": true
     },
@@ -467,13 +468,6 @@
       "summary_attempts": 6,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-17T07:01:15.417665+00:00"
-    },
-    {
-      "video_id": "4JgWM49I6Fg",
-      "title": "黃仁勳攬炒5大晶片白手套：美國最新審查令 星馬泰印是無辜的？｜沈旭暉・國際未來學・EP09 🇺🇸🇸🇬🇲🇾🇹🇭🇮🇩🇧🇷🇨🇳",
-      "published": "2026-11-19T00:00:27+00:00",
-      "url": "https://www.youtube.com/watch?v=4JgWM49I6Fg",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "Ub-DS8jueWE",
@@ -1321,14 +1315,35 @@
       "published": "2026-12-10T14:00:12+00:00",
       "url": "https://www.youtube.com/watch?v=ptO0XqZfR2Y",
       "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
+    },
+    {
+      "video_id": "Ys6FvknXvAw",
+      "title": "黃樂丈夫背景曝光，由企業詐騙到 Nvidia 晶片白手套？｜Nvidia 風波｜Simon Lab｜國際關係101｜🇨🇳🇺🇸🇸🇬🇲🇾🇹🇭",
+      "published": "2026-12-11T15:00:03+00:00",
+      "url": "https://www.youtube.com/watch?v=Ys6FvknXvAw",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "V6hFDz5IWDc",
+      "title": "非裔入讀美國名校有優惠，亞裔為何沒有？｜美國華裔廚師被殺打開潘朵拉盒子？｜沈旭暉・平行時空・EP80 🇺🇸🇨🇳🇯🇵🇰🇷🇮🇳🇳🇬🇯🇲",
+      "published": "2026-12-11T10:30:10+00:00",
+      "url": "https://www.youtube.com/watch?v=V6hFDz5IWDc",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "OLnRmerfci4",
+      "title": "大豪賭｜瑞士名錶零關稅湧入中國之後｜誰掌握名錶定價權？｜沈旭暉・世界藏寶圖・EP01 🇨🇭🇨🇳🇭🇰",
+      "published": "2026-12-11T06:00:09+00:00",
+      "url": "https://www.youtube.com/watch?v=OLnRmerfci4",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "count": 1
   },
   "greeted": true,
-  "last_run": "2026-12-11T00:27:04.441598+00:00",
+  "last_run": "2026-12-11T16:40:39.720979+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-11T00:26:58.497666+00:00"
+  "last_gemini_attempt_at": "2026-12-11T16:40:17.462669+00:00"
 }
