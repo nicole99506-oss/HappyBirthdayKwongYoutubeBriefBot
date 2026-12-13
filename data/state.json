@@ -355,7 +355,8 @@
         "pTAy0dH6JTI",
         "lwVjpm93vJ0",
         "4JgWM49I6Fg",
-        "heLLG3lYcOw"
+        "heLLG3lYcOw",
+        "VywBdWEIDfQ"
       ],
       "worker_initialized": true
     },
@@ -470,13 +471,6 @@
       "summary_attempts": 6,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-17T07:01:15.417665+00:00"
-    },
-    {
-      "video_id": "VywBdWEIDfQ",
-      "title": "澳洲不用說英文？多元文化主義，變成自願種族隔離？｜沈旭暉 x 澳洲香港人James featuring 澳洲牙體技術員Raymond｜校長會客室・國際部・EP54・字幕圖像版 🇦🇺🇨🇳🇭🇰🇹🇼",
-      "published": "2026-11-19T04:19:36+00:00",
-      "url": "https://www.youtube.com/watch?v=VywBdWEIDfQ",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "bjZ29x3BFG0",
@@ -1380,14 +1374,49 @@
       "published": "2026-12-12T15:00:22+00:00",
       "url": "https://www.youtube.com/watch?v=lQyZ54HLCoQ",
       "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
+    },
+    {
+      "video_id": "eOdHICBgHA0",
+      "title": "梁傑財兇案十大論戰｜30種立場導讀｜沈旭暉・平行時空・EP82 🇺🇸",
+      "published": "2026-12-13T10:00:29+00:00",
+      "url": "https://www.youtube.com/watch?v=eOdHICBgHA0",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "YVFlPZ8Ulh0",
+      "title": "打贏納粹的邱吉爾，也要被「取消」？🇬🇧｜沈旭暉・平行時空 #Shorts",
+      "published": "2026-12-13T10:00:24+00:00",
+      "url": "https://www.youtube.com/watch?v=YVFlPZ8Ulh0",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "cKmjf7U7J7I",
+      "title": "人人都喊 Justice for Jacky，但公道是甚麼？🇺🇸｜沈旭暉・平行時空 #Shorts",
+      "published": "2026-12-13T09:14:43+00:00",
+      "url": "https://www.youtube.com/watch?v=cKmjf7U7J7I",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "zZ4RglqVgd0",
+      "title": "王妃天崩開局穿越整頓霸凌者佀廣洋，會被控誹謗嗎？｜改名狙擊對手犯法嗎？｜奇案101・EP08 🇹🇼🇬🇧🇭🇰",
+      "published": "2026-12-13T04:00:06+00:00",
+      "url": "https://www.youtube.com/watch?v=zZ4RglqVgd0",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "N4tLJwMDlW4",
+      "title": "How the Dutch Shaped the World You Live In: Corporate Empire and Apartheid | With Danny Samar",
+      "published": "2026-12-13T09:00:36+00:00",
+      "url": "https://www.youtube.com/watch?v=N4tLJwMDlW4",
+      "channel_id": "UCVlAELI2OVTx03PvpXoLCWQ"
     }
   ],
   "daily": {
     "date": "2026-12-13",
-    "count": 1
+    "count": 2
   },
   "greeted": true,
-  "last_run": "2026-12-13T01:22:31.804219+00:00",
+  "last_run": "2026-12-13T14:51:26.486791+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-13T01:22:15.520636+00:00"
+  "last_gemini_attempt_at": "2026-12-13T14:48:40.346405+00:00"
 }
