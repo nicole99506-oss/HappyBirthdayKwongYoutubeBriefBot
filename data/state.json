@@ -359,7 +359,8 @@
         "VywBdWEIDfQ",
         "bjZ29x3BFG0",
         "tGyKIvKhUrk",
-        "LQIeUtg5_Y8"
+        "LQIeUtg5_Y8",
+        "E6bKcgVsnYA"
       ],
       "worker_initialized": true
     },
@@ -474,16 +475,6 @@
       "summary_attempts": 6,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-17T07:01:15.417665+00:00"
-    },
-    {
-      "video_id": "E6bKcgVsnYA",
-      "title": "文盲10萬鎊買「獲獎藝術家」身份 成功移民英國？｜BBC臥底揭「全球人才簽證」漏洞，法律如何堵塞？｜沈旭暉 x Sunny Li 律師｜奇案101・EP06 🇬🇧🇨🇳🇳🇬",
-      "published": "2026-11-20T11:03:11+00:00",
-      "url": "https://www.youtube.com/watch?v=E6bKcgVsnYA",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ",
-      "summary_attempts": 1,
-      "last_summary_error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-      "next_retry_at": "2026-12-16T10:54:46.986846+00:00"
     },
     {
       "video_id": "BOysrROxL2E",
@@ -1499,14 +1490,35 @@
       "published": "2026-12-15T23:00:03+00:00",
       "url": "https://www.youtube.com/watch?v=Ekr5iZxF8wc",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "03Vh0jP9wr8",
+      "title": "美國石油儲備見底？美伊戰爭將無法繼續？｜戰略儲備｜Simon Lab｜國際關係101｜🇺🇸🇮🇷",
+      "published": "2026-12-16T15:00:39+00:00",
+      "url": "https://www.youtube.com/watch?v=03Vh0jP9wr8",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "h0vJWMZQsI8",
+      "title": "新鐵幕，究竟是誰拉起？🇪🇪🇷🇺｜沈旭暉・平行時空 #Shorts",
+      "published": "2026-12-16T10:00:18+00:00",
+      "url": "https://www.youtube.com/watch?v=h0vJWMZQsI8",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "9rDRVtSQh2c",
+      "title": "俄外長T恤牛仔褲闖G20，澤連斯基軍裝訪白宮待遇大不同？｜俄羅斯、蘇聯歷代領袖通過打破外交禮儀奪取主導權秘術大全｜沈旭暉・平行時空・EP85 🇷🇺🇺🇸🇺🇦🇬🇧🇩🇪",
+      "published": "2026-12-16T10:00:03+00:00",
+      "url": "https://www.youtube.com/watch?v=9rDRVtSQh2c",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "count": 1
   },
   "greeted": true,
-  "last_run": "2026-12-16T09:54:46.990376+00:00",
+  "last_run": "2026-12-16T20:00:07.654493+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-16T09:54:35.441078+00:00"
+  "last_gemini_attempt_at": "2026-12-16T19:59:12.195275+00:00"
 }
