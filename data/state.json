@@ -360,7 +360,8 @@
         "bjZ29x3BFG0",
         "tGyKIvKhUrk",
         "LQIeUtg5_Y8",
-        "E6bKcgVsnYA"
+        "E6bKcgVsnYA",
+        "BOysrROxL2E"
       ],
       "worker_initialized": true
     },
@@ -475,13 +476,6 @@
       "summary_attempts": 6,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-17T07:01:15.417665+00:00"
-    },
-    {
-      "video_id": "BOysrROxL2E",
-      "title": "APEC中國迎賓禮儀4大反常｜習近平親迎特朗普 真正贏家是誰？普京斯人獨憔悴？越南國家主席獲禮尚往來嗎？｜沈旭暉・平行時空・EP59 🇨🇳🇺🇸🇷🇺🇻🇳🇲🇾🇯🇵🇹🇼🇭🇰",
-      "published": "2026-11-20T10:00:07+00:00",
-      "url": "https://www.youtube.com/watch?v=BOysrROxL2E",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "I8oQoWqXiLA",
@@ -1511,14 +1505,21 @@
       "published": "2026-12-16T10:00:03+00:00",
       "url": "https://www.youtube.com/watch?v=9rDRVtSQh2c",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "Lv8RAHbWeg8",
+      "title": "各路網媒對新加坡宣戰？｜新加坡點名台灣中天 186 段失實影片 黃循財為何成為流量密碼？郭文貴系網媒同樣針對新加坡？｜沈旭暉・國際未來學・EP33 🇸🇬🇨🇳🇹🇼🇺🇸",
+      "published": "2026-12-17T00:00:34+00:00",
+      "url": "https://www.youtube.com/watch?v=Lv8RAHbWeg8",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
     "date": "2026-12-17",
-    "count": 1
+    "count": 2
   },
   "greeted": true,
-  "last_run": "2026-12-16T20:00:07.654493+00:00",
+  "last_run": "2026-12-17T01:29:46.975224+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-16T19:59:12.195275+00:00"
+  "last_gemini_attempt_at": "2026-12-17T01:29:27.261511+00:00"
 }
