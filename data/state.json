@@ -361,7 +361,8 @@
         "tGyKIvKhUrk",
         "LQIeUtg5_Y8",
         "E6bKcgVsnYA",
-        "BOysrROxL2E"
+        "BOysrROxL2E",
+        "I8oQoWqXiLA"
       ],
       "worker_initialized": true
     },
@@ -476,13 +477,6 @@
       "summary_attempts": 7,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-24T08:39:49.245993+00:00"
-    },
-    {
-      "video_id": "I8oQoWqXiLA",
-      "title": "《1984》42年前早預言中美俄峰會？！｜三大國瓜分世界 下一步還會怎樣？戰爭部、真理部、仁愛部的現實諷刺｜沈旭暉・平行時空・EP60 🇨🇳🇺🇸🇷🇺",
-      "published": "2026-11-20T05:20:00+00:00",
-      "url": "https://www.youtube.com/watch?v=I8oQoWqXiLA",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "E-ovBpveDZI",
@@ -1512,14 +1506,49 @@
       "published": "2026-12-17T00:00:34+00:00",
       "url": "https://www.youtube.com/watch?v=Lv8RAHbWeg8",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "KWxNOD89vcM",
+      "title": "委內瑞拉新總統賣主求生：一年內反美領袖 變親美代理人｜馬杜羅被出賣了嗎？｜沈旭暉・平行時空・EP86 🇻🇪🇺🇸🇨🇺",
+      "published": "2026-12-17T10:00:37+00:00",
+      "url": "https://www.youtube.com/watch?v=KWxNOD89vcM",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "jrMnp5vVa-g",
+      "title": "英法想吞併俄羅斯領土？🇷🇺🇬🇧🇫🇷｜沈旭暉・平行時空 #Shorts",
+      "published": "2026-12-17T10:00:09+00:00",
+      "url": "https://www.youtube.com/watch?v=jrMnp5vVa-g",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "oZkPURfKxpA",
+      "title": "老闆被美國捉走，副手兩日內邀美合作？🇻🇪🇺🇸｜沈旭暉・平行時空 #Shorts",
+      "published": "2026-12-17T09:00:19+00:00",
+      "url": "https://www.youtube.com/watch?v=oZkPURfKxpA",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "QqtVB_20nTE",
+      "title": "The Real Risk of China's Rise",
+      "published": "2026-12-17T15:00:23+00:00",
+      "url": "https://www.youtube.com/watch?v=QqtVB_20nTE",
+      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
+    },
+    {
+      "video_id": "u6J-eGVX3Z0",
+      "title": "Is War with China Inevitable? | Ask the Professor",
+      "published": "2026-12-17T14:00:15+00:00",
+      "url": "https://www.youtube.com/watch?v=u6J-eGVX3Z0",
+      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
     }
   ],
   "daily": {
     "date": "2026-12-17",
-    "count": 2
+    "count": 3
   },
   "greeted": true,
-  "last_run": "2026-12-17T08:39:49.248179+00:00",
+  "last_run": "2026-12-17T15:55:48.320370+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-17T08:39:48.781269+00:00"
+  "last_gemini_attempt_at": "2026-12-17T15:55:04.159582+00:00"
 }
