@@ -362,7 +362,8 @@
         "LQIeUtg5_Y8",
         "E6bKcgVsnYA",
         "BOysrROxL2E",
-        "I8oQoWqXiLA"
+        "I8oQoWqXiLA",
+        "E-ovBpveDZI"
       ],
       "worker_initialized": true
     },
@@ -477,13 +478,6 @@
       "summary_attempts": 7,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-24T08:39:49.245993+00:00"
-    },
-    {
-      "video_id": "E-ovBpveDZI",
-      "title": "習近平封殺高市早苗 成效評估報告｜APEC 中日領袖如何互動？｜校長會客室・國際部・EP55 🇨🇳🇯🇵",
-      "published": "2026-11-20T04:00:14+00:00",
-      "url": "https://www.youtube.com/watch?v=E-ovBpveDZI",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "FAoRxX6D4-o",
@@ -1544,11 +1538,11 @@
     }
   ],
   "daily": {
-    "date": "2026-12-17",
-    "count": 3
+    "date": "2026-12-18",
+    "count": 1
   },
   "greeted": true,
-  "last_run": "2026-12-17T15:55:48.320370+00:00",
+  "last_run": "2026-12-17T20:40:26.895658+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-17T15:55:04.159582+00:00"
+  "last_gemini_attempt_at": "2026-12-17T20:40:13.218230+00:00"
 }
