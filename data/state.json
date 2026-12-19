@@ -365,7 +365,8 @@
         "I8oQoWqXiLA",
         "E-ovBpveDZI",
         "W70CpwZloMA",
-        "XpRqWt7Cl1Q"
+        "XpRqWt7Cl1Q",
+        "urVCHlBg-EI"
       ],
       "worker_initialized": true
     },
@@ -483,13 +484,6 @@
       "summary_attempts": 7,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-24T08:39:49.245993+00:00"
-    },
-    {
-      "video_id": "urVCHlBg-EI",
-      "title": "馬來西亞黃仁勳之劫：AI樂園見財化水？柔佛如何亡羊補牢？美國限制令動真格？大馬白手套如何逃出生天？｜沈旭暉・國際未來學・EP11 🇲🇾🇸🇬🇺🇸🇨🇳🇰🇵",
-      "published": "2026-11-21T00:00:35+00:00",
-      "url": "https://www.youtube.com/watch?v=urVCHlBg-EI",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "os2ObBQNMcY",
@@ -1547,14 +1541,28 @@
       "published": "2026-12-18T04:00:02+00:00",
       "url": "https://www.youtube.com/watch?v=N1OinpFHIZY",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "9Rwy1m0CBA0",
+      "title": "波蘭才是歐洲第一強國？G20邀請、歐洲第一軍、地下城，2050年歐洲霸權？｜沈旭暉・國際未來學・EP35 🇵🇱🇪🇺🇺🇸",
+      "published": "2026-12-19T00:00:11+00:00",
+      "url": "https://www.youtube.com/watch?v=9Rwy1m0CBA0",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "liynW_KNXa0",
+      "title": "亡國 123 年的波蘭，憑甚麼建「地下帝國」？ 🇵🇱｜沈旭暉・國際未來學 #Shorts",
+      "published": "2026-12-18T23:00:11+00:00",
+      "url": "https://www.youtube.com/watch?v=liynW_KNXa0",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
     "date": "2026-12-19",
-    "count": 2
+    "count": 3
   },
   "greeted": true,
-  "last_run": "2026-12-18T22:56:14.669301+00:00",
+  "last_run": "2026-12-19T02:25:53.186579+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-18T22:56:04.668778+00:00"
+  "last_gemini_attempt_at": "2026-12-19T02:24:16.407735+00:00"
 }
