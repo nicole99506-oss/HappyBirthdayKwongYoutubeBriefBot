@@ -378,7 +378,8 @@
         "89fI0YAx2x8",
         "BvUNPRXzMCY",
         "jjxKeajTxBw",
-        "Eg2rwFY2iqU"
+        "Eg2rwFY2iqU",
+        "Hsh2F9Jl-qc"
       ],
       "worker_initialized": true
     },
@@ -499,13 +500,6 @@
       "summary_attempts": 7,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-24T08:39:49.245993+00:00"
-    },
-    {
-      "video_id": "Hsh2F9Jl-qc",
-      "title": "法式教育戰場：全國大示威的源頭｜從法國示威讀經典《無知的教師》｜沈旭暉 x 林慎｜校長會客室・國際部・EP59 🇫🇷",
-      "published": "2026-11-24T04:00:23+00:00",
-      "url": "https://www.youtube.com/watch?v=Hsh2F9Jl-qc",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "lt8FwgqdcPE",
@@ -1605,14 +1599,28 @@
       "published": "2026-12-22T14:00:15+00:00",
       "url": "https://www.youtube.com/watch?v=YhQ2jVLJq7c",
       "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
+    },
+    {
+      "video_id": "1D3-Anq9wCc",
+      "title": "英王百年之怒｜工黨擬廢除上議院，查理三世為何罕有干政？｜沈旭暉・國際未來學 EP38 🇬🇧",
+      "published": "2026-12-23T00:00:05+00:00",
+      "url": "https://www.youtube.com/watch?v=1D3-Anq9wCc",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "N50mBKgHSKE",
+      "title": "英王平時不會公開評論政治，為何今次要為上議院罕有發聲？🇬🇧｜沈旭暉・國際未來學 #Shorts",
+      "published": "2026-12-22T23:00:35+00:00",
+      "url": "https://www.youtube.com/watch?v=N50mBKgHSKE",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
     "date": "2026-12-23",
-    "count": 1
+    "count": 2
   },
   "greeted": true,
-  "last_run": "2026-12-22T19:30:38.692062+00:00",
+  "last_run": "2026-12-23T00:36:41.219069+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-22T19:30:20.982208+00:00"
+  "last_gemini_attempt_at": "2026-12-23T00:35:47.585712+00:00"
 }
