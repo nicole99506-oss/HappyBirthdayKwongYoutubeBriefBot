@@ -380,7 +380,8 @@
         "jjxKeajTxBw",
         "Eg2rwFY2iqU",
         "Hsh2F9Jl-qc",
-        "lt8FwgqdcPE"
+        "lt8FwgqdcPE",
+        "Vkpzabv-nCQ"
       ],
       "worker_initialized": true
     },
@@ -501,13 +502,6 @@
       "summary_attempts": 7,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-24T08:39:49.245993+00:00"
-    },
-    {
-      "video_id": "Vkpzabv-nCQ",
-      "title": "黃仁勳重掌 Nvidia 全靠特朗普？民主黨下一步查白宮？｜政企關係｜Simon Lab｜國際關係101｜🇺🇸",
-      "published": "2026-11-24T15:00:08+00:00",
-      "url": "https://www.youtube.com/watch?v=Vkpzabv-nCQ",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "2cBSp7qDAbU",
@@ -1607,14 +1601,35 @@
       "published": "2026-12-22T23:00:35+00:00",
       "url": "https://www.youtube.com/watch?v=N50mBKgHSKE",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "Hfhv_4g4po8",
+      "title": "歐洲凍結俄羅斯 2,100 億，卻不敢使用？普京還有利息可收？｜凍結資產｜Simon Lab｜國際關係101｜🇪🇺🇷🇺🇺🇦",
+      "published": "2026-12-23T15:00:19+00:00",
+      "url": "https://www.youtube.com/watch?v=Hfhv_4g4po8",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "XIpOiHr8Wro",
+      "title": "中國抵制後，日本旅遊收入竟然大升？｜中國遊客武器化成效評估報告｜沈旭暉・平行時空・EP92 🇯🇵🇨🇳",
+      "published": "2026-12-23T10:00:17+00:00",
+      "url": "https://www.youtube.com/watch?v=XIpOiHr8Wro",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "bogiXd7cMvo",
+      "title": "中國抵制日本旅遊一年，為何日本旅遊收入反而上升？🇯🇵｜沈旭暉・平行時空 #Shorts",
+      "published": "2026-12-23T09:00:01+00:00",
+      "url": "https://www.youtube.com/watch?v=bogiXd7cMvo",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
     "date": "2026-12-23",
-    "count": 3
+    "count": 4
   },
   "greeted": true,
-  "last_run": "2026-12-23T07:28:04.605458+00:00",
+  "last_run": "2026-12-23T15:54:12.544353+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-23T07:27:59.237393+00:00"
+  "last_gemini_attempt_at": "2026-12-23T15:53:55.828875+00:00"
 }
