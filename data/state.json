@@ -382,7 +382,8 @@
         "Hsh2F9Jl-qc",
         "lt8FwgqdcPE",
         "Vkpzabv-nCQ",
-        "2cBSp7qDAbU"
+        "2cBSp7qDAbU",
+        "nTC1AgEluLU"
       ],
       "worker_initialized": true
     },
@@ -503,13 +504,6 @@
       "summary_attempts": 7,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-24T08:39:49.245993+00:00"
-    },
-    {
-      "video_id": "nTC1AgEluLU",
-      "title": "史瓦帝尼對台邦交可永續嗎？｜中華民國的非洲最後邦交國，如何各取所需？北京可以爭取過去嗎？｜沈旭暉 x 傅立言｜校長會客室・國際部・EP60 🇹🇼🇸🇿🇿🇦🇨🇳",
-      "published": "2026-11-25T04:00:01+00:00",
-      "url": "https://www.youtube.com/watch?v=nTC1AgEluLU",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "ri44qb4M93I",
@@ -1620,10 +1614,10 @@
   ],
   "daily": {
     "date": "2026-12-24",
-    "count": 1
+    "count": 2
   },
   "greeted": true,
-  "last_run": "2026-12-23T21:25:30.255127+00:00",
+  "last_run": "2026-12-24T02:50:04.074645+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-23T21:25:13.945674+00:00"
+  "last_gemini_attempt_at": "2026-12-24T02:49:46.614205+00:00"
 }
