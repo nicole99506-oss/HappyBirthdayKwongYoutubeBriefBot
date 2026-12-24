@@ -383,7 +383,8 @@
         "lt8FwgqdcPE",
         "Vkpzabv-nCQ",
         "2cBSp7qDAbU",
-        "nTC1AgEluLU"
+        "nTC1AgEluLU",
+        "ri44qb4M93I"
       ],
       "worker_initialized": true
     },
@@ -504,13 +505,6 @@
       "summary_attempts": 8,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-31T10:44:52.999655+00:00"
-    },
-    {
-      "video_id": "ri44qb4M93I",
-      "title": "中國率38國組「晶片丐幫」VS 美國「晶片北約」？｜一國一票能否換來AI話語權・農村包圍城市的AI戰場｜沈旭暉・國際未來學・EP14 🇨🇳🇺🇸",
-      "published": "2026-11-25T00:00:31+00:00",
-      "url": "https://www.youtube.com/watch?v=ri44qb4M93I",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "Qn9nGI52JmU",
@@ -1638,14 +1632,28 @@
       "published": "2026-12-23T21:17:44+00:00",
       "url": "https://www.youtube.com/watch?v=kUEJDHTVDNs",
       "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
+    },
+    {
+      "video_id": "aAfMlMY2ZTk",
+      "title": "日本五年防衛費 66 萬億日圓，準備台海開戰？自衛隊可以參與戰爭？｜存亡危機事態｜Simon Lab｜國際關係101｜🇯🇵🇹🇼🇺🇸🇨🇳",
+      "published": "2026-12-24T15:00:25+00:00",
+      "url": "https://www.youtube.com/watch?v=aAfMlMY2ZTk",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "h7BYs7pg0Eg",
+      "title": "More Open Than the Nazis",
+      "published": "2026-12-24T14:00:23+00:00",
+      "url": "https://www.youtube.com/watch?v=h7BYs7pg0Eg",
+      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
     }
   ],
   "daily": {
-    "date": "2026-12-24",
-    "count": 2
+    "date": "2026-12-25",
+    "count": 1
   },
   "greeted": true,
-  "last_run": "2026-12-24T10:44:53.001561+00:00",
+  "last_run": "2026-12-24T17:51:23.674709+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-24T10:44:52.635592+00:00"
+  "last_gemini_attempt_at": "2026-12-24T17:51:07.881771+00:00"
 }
