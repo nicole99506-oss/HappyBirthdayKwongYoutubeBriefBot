@@ -384,7 +384,8 @@
         "Vkpzabv-nCQ",
         "2cBSp7qDAbU",
         "nTC1AgEluLU",
-        "ri44qb4M93I"
+        "ri44qb4M93I",
+        "Qn9nGI52JmU"
       ],
       "worker_initialized": true
     },
@@ -505,13 +506,6 @@
       "summary_attempts": 8,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-31T10:44:52.999655+00:00"
-    },
-    {
-      "video_id": "Qn9nGI52JmU",
-      "title": "俄軍空襲波及使館，俄方：後果自負",
-      "published": "2026-11-24T23:30:02+00:00",
-      "url": "https://www.youtube.com/watch?v=Qn9nGI52JmU",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "2X6wZWBx-C8",
@@ -1646,14 +1640,21 @@
       "published": "2026-12-24T14:00:23+00:00",
       "url": "https://www.youtube.com/watch?v=h7BYs7pg0Eg",
       "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
+    },
+    {
+      "video_id": "IWI3UN3F72A",
+      "title": "說一句「聖誕快樂」，為何會變成特朗普的政綱？🎄🇺🇸｜沈旭暉・國際未來學 EP40 #Shorts",
+      "published": "2026-12-24T23:00:21+00:00",
+      "url": "https://www.youtube.com/watch?v=IWI3UN3F72A",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
     "date": "2026-12-25",
-    "count": 1
+    "count": 2
   },
   "greeted": true,
-  "last_run": "2026-12-24T17:51:23.674709+00:00",
+  "last_run": "2026-12-24T23:07:53.205091+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-24T17:51:07.881771+00:00"
+  "last_gemini_attempt_at": "2026-12-24T23:07:47.900448+00:00"
 }
