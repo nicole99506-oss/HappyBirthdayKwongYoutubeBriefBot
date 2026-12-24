@@ -501,9 +501,9 @@
       "published": "2026-11-13T17:31:54+00:00",
       "url": "https://www.youtube.com/watch?v=MzRkgbnZzfA",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ",
-      "summary_attempts": 7,
+      "summary_attempts": 8,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
-      "next_retry_at": "2026-12-24T08:39:49.245993+00:00"
+      "next_retry_at": "2026-12-31T10:44:52.999655+00:00"
     },
     {
       "video_id": "ri44qb4M93I",
@@ -1610,6 +1610,34 @@
       "published": "2026-12-23T09:00:01+00:00",
       "url": "https://www.youtube.com/watch?v=bogiXd7cMvo",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "oAFzK78JJKQ",
+      "title": "南韓總統又準備坐監？學運爆發，李在明干預司法？｜史上首次彈劾大法院長｜三八六世代由反抗者變成建制｜沈旭暉・平行時空・EP93 🇰🇷",
+      "published": "2026-12-24T10:00:26+00:00",
+      "url": "https://www.youtube.com/watch?v=oAFzK78JJKQ",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "F9jQir3Xiwg",
+      "title": "AI自行結婚生女，OpenAI實驗緊急煞停｜AI文明真的誕生了嗎？｜沈旭暉・國際未來學 EP39 🇺🇸",
+      "published": "2026-12-24T00:00:09+00:00",
+      "url": "https://www.youtube.com/watch?v=F9jQir3Xiwg",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "MD9pQPZuqTg",
+      "title": "AI本來負責改善晶片，為何三日之內竟然自己搞婚禮，還要「生女」？🇺🇸｜沈旭暉・國際未來學 #Shorts",
+      "published": "2026-12-23T23:00:01+00:00",
+      "url": "https://www.youtube.com/watch?v=MD9pQPZuqTg",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "kUEJDHTVDNs",
+      "title": "70 Million Tons of Rubble",
+      "published": "2026-12-23T21:17:44+00:00",
+      "url": "https://www.youtube.com/watch?v=kUEJDHTVDNs",
+      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
     }
   ],
   "daily": {
@@ -1617,7 +1645,7 @@
     "count": 2
   },
   "greeted": true,
-  "last_run": "2026-12-24T02:50:04.074645+00:00",
+  "last_run": "2026-12-24T10:44:53.001561+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-24T02:49:46.614205+00:00"
+  "last_gemini_attempt_at": "2026-12-24T10:44:52.635592+00:00"
 }
