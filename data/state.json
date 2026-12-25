@@ -491,7 +491,8 @@
         "Ub-DS8jueWE",
         "FM8BUIb414g",
         "qBh7kcV31qA",
-        "1uSfcnpm7vg"
+        "1uSfcnpm7vg",
+        "RiGvYZomfGI"
       ],
       "worker_initialized": true
     }
@@ -507,13 +508,6 @@
       "summary_attempts": 8,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-31T10:44:52.999655+00:00"
-    },
-    {
-      "video_id": "RiGvYZomfGI",
-      "title": "Trump Is Playing A Weak Hand",
-      "published": "2026-11-25T15:00:25+00:00",
-      "url": "https://www.youtube.com/watch?v=RiGvYZomfGI",
-      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
     },
     {
       "video_id": "gEM88StBZLQ",
@@ -1641,14 +1635,35 @@
       "published": "2026-12-24T23:00:21+00:00",
       "url": "https://www.youtube.com/watch?v=IWI3UN3F72A",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "6hODO_zVu-Y",
+      "title": "奇連伊士活逝世：荷李活最後一個保守派巨人？｜特朗普悼念的偶像，為何曾支持民主黨人？｜沈旭暉・平行時空・EP94 🇺🇸",
+      "published": "2026-12-25T10:00:06+00:00",
+      "url": "https://www.youtube.com/watch?v=6hODO_zVu-Y",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "6GTcIwgsG6o",
+      "title": "特朗普悼念的保守派偶像，為何曾支持民主黨人？🇺🇸｜平行時空 EP94 #Shorts",
+      "published": "2026-12-25T09:00:37+00:00",
+      "url": "https://www.youtube.com/watch?v=6GTcIwgsG6o",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "O08QpPqs75s",
+      "title": "禁說聖誕快樂？聖誕節保衛戰：政治正確如何走火入魔？｜Merry Xmas Vs Season's Greetings｜耶誕 Vs 聖誕｜沈旭暉・國際未來學 EP40 🇺🇸🇬🇧🇩🇪🇨🇳🇹🇼🎄",
+      "published": "2026-12-25T00:00:04+00:00",
+      "url": "https://www.youtube.com/watch?v=O08QpPqs75s",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
     "date": "2026-12-25",
-    "count": 3
+    "count": 4
   },
   "greeted": true,
-  "last_run": "2026-12-25T03:19:19.489925+00:00",
+  "last_run": "2026-12-25T10:53:34.316658+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-25T03:15:26.979654+00:00"
+  "last_gemini_attempt_at": "2026-12-25T10:53:29.677498+00:00"
 }
