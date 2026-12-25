@@ -386,7 +386,8 @@
         "nTC1AgEluLU",
         "ri44qb4M93I",
         "Qn9nGI52JmU",
-        "2X6wZWBx-C8"
+        "2X6wZWBx-C8",
+        "bEsx7X0GvZ4"
       ],
       "worker_initialized": true
     },
@@ -509,13 +510,6 @@
       "summary_attempts": 8,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-31T10:44:52.999655+00:00"
-    },
-    {
-      "video_id": "bEsx7X0GvZ4",
-      "title": "黃仁勳晶片助中國攻台？｜紐約時報的邏輯推論嚴謹嗎？圍繞黃仁勳的美國權力鬥爭，水有多深？｜沈旭暉・國際未來學・EP15 🇺🇸🇨🇳🇹🇼",
-      "published": "2026-11-26T00:00:32+00:00",
-      "url": "https://www.youtube.com/watch?v=bEsx7X0GvZ4",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "ATrRo-Mk7XI",
@@ -1657,14 +1651,21 @@
       "published": "2026-12-25T15:00:22+00:00",
       "url": "https://www.youtube.com/watch?v=RpoRe-9WCjQ",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "47EbX9xp2Wk",
+      "title": "比台灣加海南島還要大的庫頁島，為何北京從來不提光復？｜平行時空 EP94 #Shorts",
+      "published": "2026-12-25T23:00:34+00:00",
+      "url": "https://www.youtube.com/watch?v=47EbX9xp2Wk",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
     "date": "2026-12-26",
-    "count": 1
+    "count": 2
   },
   "greeted": true,
-  "last_run": "2026-12-25T17:53:12.681221+00:00",
+  "last_run": "2026-12-25T23:06:03.464341+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-25T17:52:51.468751+00:00"
+  "last_gemini_attempt_at": "2026-12-25T23:05:42.456942+00:00"
 }
