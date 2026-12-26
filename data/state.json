@@ -388,7 +388,8 @@
         "Qn9nGI52JmU",
         "2X6wZWBx-C8",
         "bEsx7X0GvZ4",
-        "ATrRo-Mk7XI"
+        "ATrRo-Mk7XI",
+        "uzAd4c6ZGnk"
       ],
       "worker_initialized": true
     },
@@ -511,13 +512,6 @@
       "summary_attempts": 8,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-31T10:44:52.999655+00:00"
-    },
-    {
-      "video_id": "uzAd4c6ZGnk",
-      "title": "AI 比大學教授更識教書？大學教育如何生存？｜江啟明博士 × 沈旭暉博士｜校長會客室・國際部・EP61 🎓",
-      "published": "2026-11-26T04:00:32+00:00",
-      "url": "https://www.youtube.com/watch?v=uzAd4c6ZGnk",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "-cMZ-94kxM4",
@@ -1659,14 +1653,35 @@
       "published": "2026-12-26T00:00:01+00:00",
       "url": "https://www.youtube.com/watch?v=3NEL-nHH8Hs",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "xlspGTTeiUM",
+      "title": "蘇聯亡國週年祭：戈爾巴喬夫，歷史英雄還是罪人？｜重溫林健忠博士訪問，親述與戈爾巴喬夫的對話｜沈旭暉・平行時空・EP95 ☭🇷🇺",
+      "published": "2026-12-26T10:00:33+00:00",
+      "url": "https://www.youtube.com/watch?v=xlspGTTeiUM",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "fYNfihBT7XY",
+      "title": "拿了諾貝爾和平獎，為何只得 0.5% 選票？☭｜沈旭暉・平行時空 EP95 #Shorts",
+      "published": "2026-12-26T09:00:17+00:00",
+      "url": "https://www.youtube.com/watch?v=fYNfihBT7XY",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "Ka93NycEYaE",
+      "title": "What the Hell Is Europe Becoming? | A Dialogue with Dimitri Lascaris",
+      "published": "2026-12-26T09:00:35+00:00",
+      "url": "https://www.youtube.com/watch?v=Ka93NycEYaE",
+      "channel_id": "UCVlAELI2OVTx03PvpXoLCWQ"
     }
   ],
   "daily": {
     "date": "2026-12-26",
-    "count": 3
+    "count": 4
   },
   "greeted": true,
-  "last_run": "2026-12-26T03:12:38.156984+00:00",
+  "last_run": "2026-12-26T10:25:07.206508+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-26T03:11:46.666356+00:00"
+  "last_gemini_attempt_at": "2026-12-26T10:24:44.905236+00:00"
 }
