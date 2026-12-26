@@ -390,7 +390,8 @@
         "bEsx7X0GvZ4",
         "ATrRo-Mk7XI",
         "uzAd4c6ZGnk",
-        "-cMZ-94kxM4"
+        "-cMZ-94kxM4",
+        "_YAsfgCYcdY"
       ],
       "worker_initialized": true
     },
@@ -513,13 +514,6 @@
       "summary_attempts": 8,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-31T10:44:52.999655+00:00"
-    },
-    {
-      "video_id": "_YAsfgCYcdY",
-      "title": "洋流效應，選舉聲勢浩大反成風險？｜選舉動員｜Simon Lab｜國際關係101｜🇹🇼",
-      "published": "2026-11-26T15:01:15+00:00",
-      "url": "https://www.youtube.com/watch?v=_YAsfgCYcdY",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "ghK7xuKFJdU",
@@ -1679,10 +1673,10 @@
   ],
   "daily": {
     "date": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "greeted": true,
-  "last_run": "2026-12-26T16:55:32.272205+00:00",
+  "last_run": "2026-12-26T21:00:31.912222+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-26T16:55:04.746351+00:00"
+  "last_gemini_attempt_at": "2026-12-26T21:00:04.006992+00:00"
 }
