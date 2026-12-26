@@ -387,7 +387,8 @@
         "ri44qb4M93I",
         "Qn9nGI52JmU",
         "2X6wZWBx-C8",
-        "bEsx7X0GvZ4"
+        "bEsx7X0GvZ4",
+        "ATrRo-Mk7XI"
       ],
       "worker_initialized": true
     },
@@ -510,13 +511,6 @@
       "summary_attempts": 8,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-31T10:44:52.999655+00:00"
-    },
-    {
-      "video_id": "ATrRo-Mk7XI",
-      "title": "北韓新國旗，竟無人發現？金正恩改國旗背後的精密計算｜數典忘祖 北韓拒絕統一？｜沈旭暉・平行時空・EP65 🇰🇵🇰🇷",
-      "published": "2026-11-26T10:00:36+00:00",
-      "url": "https://www.youtube.com/watch?v=ATrRo-Mk7XI",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "uzAd4c6ZGnk",
@@ -1658,14 +1652,21 @@
       "published": "2026-12-25T23:00:34+00:00",
       "url": "https://www.youtube.com/watch?v=47EbX9xp2Wk",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "3NEL-nHH8Hs",
+      "title": "光復庫頁島？中國民族主義的「第一大島夢」｜中俄無上限友誼背後的伏筆｜日本樺太廳捲土重來？｜沈旭暉・國際未來學・EP41 🇨🇳🇷🇺🇯🇵",
+      "published": "2026-12-26T00:00:01+00:00",
+      "url": "https://www.youtube.com/watch?v=3NEL-nHH8Hs",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
     "date": "2026-12-26",
-    "count": 2
+    "count": 3
   },
   "greeted": true,
-  "last_run": "2026-12-25T23:06:03.464341+00:00",
+  "last_run": "2026-12-26T03:12:38.156984+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-25T23:05:42.456942+00:00"
+  "last_gemini_attempt_at": "2026-12-26T03:11:46.666356+00:00"
 }
