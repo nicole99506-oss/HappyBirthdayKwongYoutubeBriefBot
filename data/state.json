@@ -501,7 +501,8 @@
         "qBh7kcV31qA",
         "1uSfcnpm7vg",
         "RiGvYZomfGI",
-        "gEM88StBZLQ"
+        "gEM88StBZLQ",
+        "ff_XIpjnEig"
       ],
       "worker_initialized": true
     }
@@ -517,13 +518,6 @@
       "summary_attempts": 8,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-31T10:44:52.999655+00:00"
-    },
-    {
-      "video_id": "ff_XIpjnEig",
-      "title": "Air Power Can't Topple A Regime",
-      "published": "2026-11-27T15:00:22+00:00",
-      "url": "https://www.youtube.com/watch?v=ff_XIpjnEig",
-      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
     },
     {
       "video_id": "iWF6AbiictA",
@@ -1700,14 +1694,21 @@
       "published": "2026-12-27T03:00:34+00:00",
       "url": "https://www.youtube.com/watch?v=KENxZMxYv4Q",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "O5BYjNGNtvw",
+      "title": "Cybersecurity Overvaluation and a per share valuation approach",
+      "published": "2026-12-27T15:30:37+00:00",
+      "url": "https://www.youtube.com/watch?v=O5BYjNGNtvw",
+      "channel_id": "UCAHr-sT0AjrD3sBwr1eRUNg"
     }
   ],
   "daily": {
-    "date": "2026-12-27",
-    "count": 5
+    "date": "2026-12-28",
+    "count": 1
   },
   "greeted": true,
-  "last_run": "2026-12-27T15:30:04.875321+00:00",
+  "last_run": "2026-12-27T20:50:19.219850+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-27T15:29:46.667917+00:00"
+  "last_gemini_attempt_at": "2026-12-27T20:50:14.036562+00:00"
 }
