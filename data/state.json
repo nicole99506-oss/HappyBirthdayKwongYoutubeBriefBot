@@ -393,7 +393,8 @@
         "-cMZ-94kxM4",
         "_YAsfgCYcdY",
         "ghK7xuKFJdU",
-        "L2c66T4ekjw"
+        "L2c66T4ekjw",
+        "C5NOmyuQTg4"
       ],
       "worker_initialized": true
     },
@@ -516,13 +517,6 @@
       "summary_attempts": 8,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-31T10:44:52.999655+00:00"
-    },
-    {
-      "video_id": "C5NOmyuQTg4",
-      "title": "中國汽車領先全球？出口暴升成全球第一？｜產能過剩｜Simon Lab｜國際關係101｜🇨🇳🇪🇺🇲🇽🇷🇺🇨🇦",
-      "published": "2026-11-27T15:00:24+00:00",
-      "url": "https://www.youtube.com/watch?v=C5NOmyuQTg4",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "ff_XIpjnEig",
@@ -1671,14 +1665,49 @@
       "published": "2026-12-26T23:00:03+00:00",
       "url": "https://www.youtube.com/watch?v=Nnj82pSqrvg",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "JTNNXVxG5p0",
+      "title": "烏克蘭與阿爾蓋達武裝份子站在同一陣線？｜代理人戰爭｜Simon Lab｜國際關係101｜🇺🇦🇷🇺🇲🇱",
+      "published": "2026-12-27T15:00:14+00:00",
+      "url": "https://www.youtube.com/watch?v=JTNNXVxG5p0",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "TDCd_GfYUI0",
+      "title": "英王聖誕文告深度賞析：六分鐘演辭背後，千年英國文明史的十五課｜如何警告AI，而沒有說一句AI？｜沈旭暉・平行時空 EP96 🇬🇧👑",
+      "published": "2026-12-27T10:00:38+00:00",
+      "url": "https://www.youtube.com/watch?v=TDCd_GfYUI0",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "6k7YAr5XFo4",
+      "title": "英王怎樣警告AI，而沒有說過一句AI？🇬🇧👑｜沈旭暉・平行時空 EP96 #Shorts",
+      "published": "2026-12-27T09:00:06+00:00",
+      "url": "https://www.youtube.com/watch?v=6k7YAr5XFo4",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "NaBHr3LZOmQ",
+      "title": "特朗普派小特朗普出兵海地黑幫？薩爾瓦多出兵海地之謎｜沈旭暉・山旮旯十分深度遊 EP01 🇭🇹🇸🇻🇺🇸",
+      "published": "2026-12-27T04:00:10+00:00",
+      "url": "https://www.youtube.com/watch?v=NaBHr3LZOmQ",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "KENxZMxYv4Q",
+      "title": "四個人失蹤，為何薩爾瓦多要派二千多人出兵海地？🇭🇹🇸🇻｜沈旭暉・山旮旯十分深度遊 EP01 #Shorts",
+      "published": "2026-12-27T03:00:34+00:00",
+      "url": "https://www.youtube.com/watch?v=KENxZMxYv4Q",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
     "date": "2026-12-27",
-    "count": 4
+    "count": 5
   },
   "greeted": true,
-  "last_run": "2026-12-27T07:29:09.092052+00:00",
+  "last_run": "2026-12-27T15:30:04.875321+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-27T07:27:39.062371+00:00"
+  "last_gemini_attempt_at": "2026-12-27T15:29:46.667917+00:00"
 }
