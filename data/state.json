@@ -502,7 +502,8 @@
         "1uSfcnpm7vg",
         "RiGvYZomfGI",
         "gEM88StBZLQ",
-        "ff_XIpjnEig"
+        "ff_XIpjnEig",
+        "iWF6AbiictA"
       ],
       "worker_initialized": true
     }
@@ -518,13 +519,6 @@
       "summary_attempts": 8,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-31T10:44:52.999655+00:00"
-    },
-    {
-      "video_id": "iWF6AbiictA",
-      "title": "Regime Change Always Fails | Ask the Professor",
-      "published": "2026-11-27T14:00:33+00:00",
-      "url": "https://www.youtube.com/watch?v=iWF6AbiictA",
-      "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
     },
     {
       "video_id": "IRXluqrFf4w",
@@ -1701,14 +1695,28 @@
       "published": "2026-12-27T15:30:37+00:00",
       "url": "https://www.youtube.com/watch?v=O5BYjNGNtvw",
       "channel_id": "UCAHr-sT0AjrD3sBwr1eRUNg"
+    },
+    {
+      "video_id": "yW_OCZLxTcE",
+      "title": "史太林勞改鬼城，變身俄美抗中AI堡壘？｜普京邀請特朗普 在北極建地下數據中心｜流放西伯利亞的恐怖經歷 古拉格群島的前世今生｜沈旭暉・國際未來學 EP43 🇷🇺🇺🇸🇨🇳",
+      "published": "2026-12-28T00:00:31+00:00",
+      "url": "https://www.youtube.com/watch?v=yW_OCZLxTcE",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "FZFtkm_FCZI",
+      "title": "史太林的勞改營，為何會變成AI數據中心？🇷🇺🤖｜沈旭暉・國際未來學 EP43 #Shorts",
+      "published": "2026-12-27T23:00:02+00:00",
+      "url": "https://www.youtube.com/watch?v=FZFtkm_FCZI",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
     "date": "2026-12-28",
-    "count": 1
+    "count": 2
   },
   "greeted": true,
-  "last_run": "2026-12-27T20:50:19.219850+00:00",
+  "last_run": "2026-12-28T01:25:58.933606+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-27T20:50:14.036562+00:00"
+  "last_gemini_attempt_at": "2026-12-28T01:25:39.550681+00:00"
 }
