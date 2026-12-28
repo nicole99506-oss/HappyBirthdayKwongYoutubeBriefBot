@@ -395,7 +395,8 @@
         "ghK7xuKFJdU",
         "L2c66T4ekjw",
         "C5NOmyuQTg4",
-        "IRXluqrFf4w"
+        "IRXluqrFf4w",
+        "zq1MJnzPpj0"
       ],
       "worker_initialized": true
     },
@@ -520,13 +521,6 @@
       "summary_attempts": 8,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-31T10:44:52.999655+00:00"
-    },
-    {
-      "video_id": "zq1MJnzPpj0",
-      "title": "如何增加人口100%：一夫二妻、一妻二夫，少子化剋星？｜台灣大選另類政綱·日本如何回應少子化·由伊斯蘭四妻到猶太極保守派｜沈旭暉・國際未來學・EP17 🇹🇼🇯🇵🇮🇷🇮🇱",
-      "published": "2026-11-28T00:00:32+00:00",
-      "url": "https://www.youtube.com/watch?v=zq1MJnzPpj0",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "21bczUiZq6Y",
@@ -1724,14 +1718,28 @@
       "published": "2026-12-28T03:00:30+00:00",
       "url": "https://www.youtube.com/watch?v=lTNZEy2jGAk",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "8jVENVpi6l8",
+      "title": "美國突襲古巴 未來發展的十個疑問｜特朗普大戰略逐點分析：委內瑞拉模式能複製嗎？｜沈旭暉・平行時空突發評論 EP97 🇺🇸🇨🇺🇻🇪",
+      "published": "2026-12-28T12:52:06+00:00",
+      "url": "https://www.youtube.com/watch?v=8jVENVpi6l8",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "9impMkVYde4",
+      "title": "特朗普為甚麼選12月28日突襲古巴？🇺🇸🇨🇺｜沈旭暉・平行時空 EP97 #Shorts",
+      "published": "2026-12-28T12:30:38+00:00",
+      "url": "https://www.youtube.com/watch?v=9impMkVYde4",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
-    "date": "2026-12-28",
-    "count": 3
+    "date": "2026-12-29",
+    "count": 1
   },
   "greeted": true,
-  "last_run": "2026-12-28T10:01:25.491375+00:00",
+  "last_run": "2026-12-28T20:57:10.701216+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-28T10:01:07.423112+00:00"
+  "last_gemini_attempt_at": "2026-12-28T20:56:53.463369+00:00"
 }
