@@ -397,7 +397,8 @@
         "C5NOmyuQTg4",
         "IRXluqrFf4w",
         "zq1MJnzPpj0",
-        "21bczUiZq6Y"
+        "21bczUiZq6Y",
+        "-4HFco46XmY"
       ],
       "worker_initialized": true
     },
@@ -522,13 +523,6 @@
       "summary_attempts": 8,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-31T10:44:52.999655+00:00"
-    },
-    {
-      "video_id": "-4HFco46XmY",
-      "title": "台灣里長成中共統戰基地？反滲透法防不勝防？｜基層統戰｜Simon Lab｜國際關係101｜🇹🇼🇨🇳",
-      "published": "2026-11-28T10:00:31+00:00",
-      "url": "https://www.youtube.com/watch?v=-4HFco46XmY",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "3R8Sv2zumfw",
@@ -1726,14 +1720,56 @@
       "published": "2026-12-28T12:30:38+00:00",
       "url": "https://www.youtube.com/watch?v=9impMkVYde4",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "KMhWo71qpzQ",
+      "title": "古巴境內竟有美軍基地 會由關塔那摩陸路入侵？｜「古巴香港」有回歸一日嗎？每年4085美元租金，卡斯特羅為何不收？｜沈旭暉・平行時空 EP98 🇺🇸🇨🇺",
+      "published": "2026-12-29T10:00:33+00:00",
+      "url": "https://www.youtube.com/watch?v=KMhWo71qpzQ",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "8SjRkyeU5-A",
+      "title": "美國租關塔那摩基地，每年只付4,085美元？🇺🇸🇨🇺｜沈旭暉・平行時空 EP98 #Shorts",
+      "published": "2026-12-29T09:00:05+00:00",
+      "url": "https://www.youtube.com/watch?v=8SjRkyeU5-A",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "TfavyYjwGaU",
+      "title": "千里達倒戈，古巴四面楚歌？加勒比海小國率先跪低，跟古巴割席投向特朗普｜沈旭暉・山旮旯十分深度遊 EP03 🇹🇹🇨🇺🇺🇸",
+      "published": "2026-12-29T04:00:33+00:00",
+      "url": "https://www.youtube.com/watch?v=TfavyYjwGaU",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "LId-ikiLgcs",
+      "title": "小國千里達，為何急急跟古巴割席？🇹🇹🇨🇺｜沈旭暉・山旮旯十分深度遊 EP03 #Shorts",
+      "published": "2026-12-29T03:00:31+00:00",
+      "url": "https://www.youtube.com/watch?v=LId-ikiLgcs",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "IUOXD8fHP1E",
+      "title": "黃仁勳後院失火，Intel空手入白刃？｜特朗普入股英特爾，美國商務部既是球證又是球員｜美國版「國企」的大棋｜沈旭暉・國際未來學 EP44 🇺🇸🇨🇳",
+      "published": "2026-12-29T00:00:38+00:00",
+      "url": "https://www.youtube.com/watch?v=IUOXD8fHP1E",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "oqpoeJ5pxV4",
+      "title": "輝達不能賣的晶片，英特爾為何可能賣到中國？🇺🇸🇨🇳｜沈旭暉・國際未來學 EP44 #Shorts",
+      "published": "2026-12-28T23:00:03+00:00",
+      "url": "https://www.youtube.com/watch?v=oqpoeJ5pxV4",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
     "date": "2026-12-29",
-    "count": 2
+    "count": 3
   },
   "greeted": true,
-  "last_run": "2026-12-29T03:49:07.550510+00:00",
+  "last_run": "2026-12-29T12:54:04.810407+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-29T03:48:46.250791+00:00"
+  "last_gemini_attempt_at": "2026-12-29T12:53:40.523971+00:00"
 }
