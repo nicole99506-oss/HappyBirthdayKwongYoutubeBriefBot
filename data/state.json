@@ -396,7 +396,8 @@
         "L2c66T4ekjw",
         "C5NOmyuQTg4",
         "IRXluqrFf4w",
-        "zq1MJnzPpj0"
+        "zq1MJnzPpj0",
+        "21bczUiZq6Y"
       ],
       "worker_initialized": true
     },
@@ -521,13 +522,6 @@
       "summary_attempts": 8,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-31T10:44:52.999655+00:00"
-    },
-    {
-      "video_id": "21bczUiZq6Y",
-      "title": "藍綠平手・洋流敗選：誰是最大贏家？台灣九合一選舉結果40點分析｜沈旭暉・平行時空・EP67 🇹🇼🇨🇳🇺🇸",
-      "published": "2026-11-28T14:46:58+00:00",
-      "url": "https://www.youtube.com/watch?v=21bczUiZq6Y",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "-4HFco46XmY",
@@ -1736,10 +1730,10 @@
   ],
   "daily": {
     "date": "2026-12-29",
-    "count": 1
+    "count": 2
   },
   "greeted": true,
-  "last_run": "2026-12-28T20:57:10.701216+00:00",
+  "last_run": "2026-12-29T03:49:07.550510+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-28T20:56:53.463369+00:00"
+  "last_gemini_attempt_at": "2026-12-29T03:48:46.250791+00:00"
 }
