@@ -62,7 +62,8 @@
         "HHW-OrZTpRk",
         "91HpmjjWHEw",
         "SsVepUjxDlY",
-        "lU-oG72KI6s"
+        "lU-oG72KI6s",
+        "kkCbJZXdNHg"
       ],
       "worker_initialized": true
     },
@@ -527,13 +528,6 @@
       "summary_attempts": 8,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-31T10:44:52.999655+00:00"
-    },
-    {
-      "video_id": "kkCbJZXdNHg",
-      "title": "Big Rebound, Technicals now lead, and DRAM/NAND prices",
-      "published": "2026-11-29T15:00:13+00:00",
-      "url": "https://www.youtube.com/watch?v=kkCbJZXdNHg",
-      "channel_id": "UCAHr-sT0AjrD3sBwr1eRUNg"
     },
     {
       "video_id": "3KnV3Zh6yq4",
@@ -1815,14 +1809,21 @@
       "published": "2026-12-30T10:00:34+00:00",
       "url": "https://www.youtube.com/watch?v=vgasjx5HXsY",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "45sjD3ooipI",
+      "title": "出兵古巴之前，61個新帳戶全部落注：純粹好彩，還是內幕消息？🇺🇸🇨🇺｜沈旭暉・國際未來學 EP46 #Shorts",
+      "published": "2026-12-30T23:00:38+00:00",
+      "url": "https://www.youtube.com/watch?v=45sjD3ooipI",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
     "date": "2026-12-31",
-    "count": 1
+    "count": 2
   },
   "greeted": true,
-  "last_run": "2026-12-30T17:51:09.107706+00:00",
+  "last_run": "2026-12-30T23:51:19.876240+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-30T17:50:53.589810+00:00"
+  "last_gemini_attempt_at": "2026-12-30T23:50:42.982977+00:00"
 }
