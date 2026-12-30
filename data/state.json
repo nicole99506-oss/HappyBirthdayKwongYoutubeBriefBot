@@ -400,7 +400,8 @@
         "21bczUiZq6Y",
         "-4HFco46XmY",
         "KK9VVIW44fM",
-        "Rh4RJs8twP4"
+        "Rh4RJs8twP4",
+        "tBc-MrkIy3M"
       ],
       "worker_initialized": true
     },
@@ -526,13 +527,6 @@
       "summary_attempts": 8,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-31T10:44:52.999655+00:00"
-    },
-    {
-      "video_id": "tBc-MrkIy3M",
-      "title": "2028年國民黨誰選總統？台灣九合一選舉後形勢檢討｜盧秀燕、蔣萬安、鄭麗文、江啓臣、柯文哲、黃國昌、郭台銘、習近平如何部署？｜沈旭暉 × 傅立言｜校長會客室・國際部・EP64 🇹🇼🇨🇳",
-      "published": "2026-11-29T04:00:17+00:00",
-      "url": "https://www.youtube.com/watch?v=tBc-MrkIy3M",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "kkCbJZXdNHg",
@@ -1800,14 +1794,35 @@
       "published": "2026-12-30T09:00:27+00:00",
       "url": "https://www.youtube.com/watch?v=NPzD-X6JH1o",
       "channel_id": "UCVlAELI2OVTx03PvpXoLCWQ"
+    },
+    {
+      "video_id": "jc8mK5LAmms",
+      "title": "中國救樓市，不准再預售？樓未起好，誰替發展商墊錢｜樓市泡沫｜Simon Lab｜國際關係101｜🇨🇳",
+      "published": "2026-12-30T15:00:35+00:00",
+      "url": "https://www.youtube.com/watch?v=jc8mK5LAmms",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "ZzM3pC6aZV0",
+      "title": "國際關係教室｜2026年12月30日一分鐘新聞  #國際關係 #新聞",
+      "published": "2026-12-30T10:45:39+00:00",
+      "url": "https://www.youtube.com/watch?v=ZzM3pC6aZV0",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "vgasjx5HXsY",
+      "title": "買兩邊：卡斯特羅家族竟現親美接班人？古巴「真田家」的對沖智慧：螃蟹、網紅與黑馬奧斯卡｜沈旭暉・平行時空 EP99 🇨🇺🇺🇸",
+      "published": "2026-12-30T10:00:34+00:00",
+      "url": "https://www.youtube.com/watch?v=vgasjx5HXsY",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
-    "date": "2026-12-30",
-    "count": 3
+    "date": "2026-12-31",
+    "count": 1
   },
   "greeted": true,
-  "last_run": "2026-12-30T09:38:56.113318+00:00",
+  "last_run": "2026-12-30T17:51:09.107706+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-30T09:38:41.295048+00:00"
+  "last_gemini_attempt_at": "2026-12-30T17:50:53.589810+00:00"
 }
