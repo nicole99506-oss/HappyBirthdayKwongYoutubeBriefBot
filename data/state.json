@@ -398,7 +398,8 @@
         "IRXluqrFf4w",
         "zq1MJnzPpj0",
         "21bczUiZq6Y",
-        "-4HFco46XmY"
+        "-4HFco46XmY",
+        "KK9VVIW44fM"
       ],
       "worker_initialized": true
     },
@@ -524,13 +525,6 @@
       "summary_attempts": 8,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2026-12-31T10:44:52.999655+00:00"
-    },
-    {
-      "video_id": "KK9VVIW44fM",
-      "title": "何不直接用AI投票？｜按一個鍵就知道誰當選，民主會更好，還是被掏空？｜沈旭暉・國際未來學・EP18 🇹🇼🇺🇸🇬🇧🗳️",
-      "published": "2026-11-29T00:00:33+00:00",
-      "url": "https://www.youtube.com/watch?v=KK9VVIW44fM",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "Rh4RJs8twP4",
@@ -1770,14 +1764,21 @@
       "published": "2026-12-29T16:13:25+00:00",
       "url": "https://www.youtube.com/watch?v=15kmpW2fIKk",
       "channel_id": "UCEaoODAZJF5w20lzcX1v03w"
+    },
+    {
+      "video_id": "mCkQk_3Hu4I",
+      "title": "中國在古巴建秘密基地？監聽美軍兼偷師馬斯克？｜「大象籠」天線、間諜氣球與魯比奧的十年警告｜沈旭暉・國際未來學 EP45 🇨🇳🇨🇺🇺🇸",
+      "published": "2026-12-29T23:57:52+00:00",
+      "url": "https://www.youtube.com/watch?v=mCkQk_3Hu4I",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
     "date": "2026-12-30",
-    "count": 1
+    "count": 2
   },
   "greeted": true,
-  "last_run": "2026-12-29T20:53:56.476798+00:00",
+  "last_run": "2026-12-30T02:00:37.082366+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2026-12-29T20:53:23.787115+00:00"
+  "last_gemini_attempt_at": "2026-12-30T01:59:37.270832+00:00"
 }
