@@ -406,7 +406,8 @@
         "3KnV3Zh6yq4",
         "2dHtLrwIVuw",
         "duz00CzeLlw",
-        "Wh-m1YHJhhQ"
+        "Wh-m1YHJhhQ",
+        "qL-gYgJcLvY"
       ],
       "worker_initialized": true
     },
@@ -532,13 +533,6 @@
       "summary_attempts": 9,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2027-01-07T15:31:36.738515+00:00"
-    },
-    {
-      "video_id": "qL-gYgJcLvY",
-      "title": "越南自古以來是中國一部份？明朝朝貢制度與安南特殊關係｜趙善軒 x 沈旭暉｜校長會客室・歷史部・EP66 🇨🇳🇻🇳🇰🇭🇱🇦🇯🇵🇹🇼",
-      "published": "2026-12-01T04:00:15+00:00",
-      "url": "https://www.youtube.com/watch?v=qL-gYgJcLvY",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "Thczl3dJQUM",
@@ -1939,14 +1933,28 @@
       "published": "2027-01-01T03:00:11+00:00",
       "url": "https://www.youtube.com/watch?v=e5uQXV8jTLQ",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "2UCiZfZmiDM",
+      "title": "美國禁售中國汽車十五年，是怕了中國？｜經濟安全｜Simon Lab｜國際關係101｜🇺🇸🇨🇳🇯🇵",
+      "published": "2027-01-01T15:00:34+00:00",
+      "url": "https://www.youtube.com/watch?v=2UCiZfZmiDM",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "2448fD-pxtg",
+      "title": "美國真的會撤走駐韓美軍嗎？鑰匙在這個人手上 🇺🇸🇰🇷 #Shorts",
+      "published": "2027-01-01T12:00:24+00:00",
+      "url": "https://www.youtube.com/watch?v=2448fD-pxtg",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
-    "date": "2027-01-01",
-    "count": 3
+    "date": "2027-01-02",
+    "count": 1
   },
   "greeted": true,
-  "last_run": "2027-01-01T11:33:08.644396+00:00",
+  "last_run": "2027-01-01T20:11:35.793096+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2027-01-01T11:32:48.099334+00:00"
+  "last_gemini_attempt_at": "2027-01-01T20:11:20.709447+00:00"
 }
