@@ -407,7 +407,8 @@
         "2dHtLrwIVuw",
         "duz00CzeLlw",
         "Wh-m1YHJhhQ",
-        "qL-gYgJcLvY"
+        "qL-gYgJcLvY",
+        "Thczl3dJQUM"
       ],
       "worker_initialized": true
     },
@@ -533,13 +534,6 @@
       "summary_attempts": 9,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2027-01-07T15:31:36.738515+00:00"
-    },
-    {
-      "video_id": "Thczl3dJQUM",
-      "title": "Elon Musk 向美國兒童狂派千億股份，無須工作就有收入新時代來臨？｜全民基本收入 UBI 如何操作，錢從何來？SpaceX 可以取代政府嗎？｜沈旭暉・國際未來學・EP20 🇺🇸",
-      "published": "2026-12-01T00:00:04+00:00",
-      "url": "https://www.youtube.com/watch?v=Thczl3dJQUM",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "WMGv-NgpsCk",
@@ -1947,14 +1941,35 @@
       "published": "2027-01-01T12:00:24+00:00",
       "url": "https://www.youtube.com/watch?v=2448fD-pxtg",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "MGeP_BXLsvk",
+      "title": "特朗普否決，不到一天被兩院推翻：連共和黨自己人都反他？ #shorts",
+      "published": "2027-01-02T01:00:31+00:00",
+      "url": "https://www.youtube.com/watch?v=MGeP_BXLsvk",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "11VyEw53tMo",
+      "title": "上帝打救古巴？五任教宗如何保住共產政權｜美國教宗良十四世調解，反而火上加油？｜卡斯特羅兄弟竟想重返教會？｜沈旭暉・國際未來學 EP48 🇨🇺🇻🇦🇺🇸",
+      "published": "2027-01-02T00:00:06+00:00",
+      "url": "https://www.youtube.com/watch?v=11VyEw53tMo",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "O2MSGg1rgZY",
+      "title": "為甚麼上帝要打救共產古巴？卡斯特羅兄弟竟想重返教會🇨🇺🇻🇦｜沈旭暉・平行時空 EP101 #Shorts",
+      "published": "2027-01-01T23:00:20+00:00",
+      "url": "https://www.youtube.com/watch?v=O2MSGg1rgZY",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
     "date": "2027-01-02",
-    "count": 1
+    "count": 2
   },
   "greeted": true,
-  "last_run": "2027-01-01T20:11:35.793096+00:00",
+  "last_run": "2027-01-02T01:23:50.485904+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2027-01-01T20:11:20.709447+00:00"
+  "last_gemini_attempt_at": "2027-01-02T01:23:18.366692+00:00"
 }
