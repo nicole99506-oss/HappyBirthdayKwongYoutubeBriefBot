@@ -408,7 +408,8 @@
         "duz00CzeLlw",
         "Wh-m1YHJhhQ",
         "qL-gYgJcLvY",
-        "Thczl3dJQUM"
+        "Thczl3dJQUM",
+        "WMGv-NgpsCk"
       ],
       "worker_initialized": true
     },
@@ -534,13 +535,6 @@
       "summary_attempts": 9,
       "last_summary_error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
       "next_retry_at": "2027-01-07T15:31:36.738515+00:00"
-    },
-    {
-      "video_id": "WMGv-NgpsCk",
-      "title": "72萬俄軍死亡，普京為何還打得下去？｜「戰鬥民族」不是「戰勝民族」，為何俄軍傷亡從來驚人｜SimonLab｜烽火大地101 🇷🇺🇺🇦",
-      "published": "2026-12-02T04:00:32+00:00",
-      "url": "https://www.youtube.com/watch?v=WMGv-NgpsCk",
-      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     },
     {
       "video_id": "2Y8blIRfMKw",
@@ -1962,14 +1956,35 @@
       "published": "2027-01-01T23:00:20+00:00",
       "url": "https://www.youtube.com/watch?v=O2MSGg1rgZY",
       "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "E1Ni0_YNsqo",
+      "title": "一邊停火，一邊炸死將軍：這次是和平，還是俄軍喘息？ #shorts",
+      "published": "2027-01-02T06:00:11+00:00",
+      "url": "https://www.youtube.com/watch?v=E1Ni0_YNsqo",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "iY2OtXKLYMw",
+      "title": "瓦努阿圖單挑法國：奪島法律戰，海域大如德國｜是島還是礁？南海仲裁翻版｜沈旭暉・山旮旯十分深度遊 EP07 🇻🇺🇳🇨🇫🇷",
+      "published": "2027-01-02T04:00:19+00:00",
+      "url": "https://www.youtube.com/watch?v=iY2OtXKLYMw",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
+    },
+    {
+      "video_id": "Al7ehqx7nMA",
+      "title": "法國為何珍而重之，管治兩座沒人住的火山島？🇻🇺🇫🇷｜沈旭暉・山旮旯十分深度遊 EP07 #Shorts",
+      "published": "2027-01-02T03:00:32+00:00",
+      "url": "https://www.youtube.com/watch?v=Al7ehqx7nMA",
+      "channel_id": "UCXf8jlTSP9kp6g4ROCfgvbQ"
     }
   ],
   "daily": {
     "date": "2027-01-02",
-    "count": 2
+    "count": 3
   },
   "greeted": true,
-  "last_run": "2027-01-02T01:23:50.485904+00:00",
+  "last_run": "2027-01-02T08:11:27.571893+00:00",
   "last_error_notified": "2026-10-16",
-  "last_gemini_attempt_at": "2027-01-02T01:23:18.366692+00:00"
+  "last_gemini_attempt_at": "2027-01-02T08:11:03.288776+00:00"
 }
